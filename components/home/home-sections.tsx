@@ -1,0 +1,206 @@
+'use client'
+
+import Link from 'next/link'
+import {
+  ArrowRight,
+  Bot,
+  ClipboardCheck,
+  Cloud,
+  FileSearch,
+  Headphones,
+  Layers,
+  LifeBuoy,
+  MessagesSquare,
+  Network,
+  Receipt,
+  Repeat,
+  ShieldCheck,
+  ShieldOff,
+  TrendingUp,
+  type LucideIcon,
+} from 'lucide-react'
+import { useLanguage } from '@/components/language-provider'
+import { SectionHeading } from '@/components/section-heading'
+import { Video } from '@/components/home/video'
+
+function Card({ icon: Icon, title, body }: { icon: LucideIcon; title: string; body: string }) {
+  return (
+    <article className="flex flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6 transition-colors hover:border-brand/50">
+      <span className="flex size-10 items-center justify-center rounded-xl border border-border bg-background/60">
+        <Icon className="size-5 text-brand" aria-hidden="true" />
+      </span>
+      <h3 className="text-lg font-semibold tracking-tight">{title}</h3>
+      <p className="text-sm leading-relaxed text-muted-foreground">{body}</p>
+    </article>
+  )
+}
+
+const wrap = 'mx-auto w-full max-w-6xl px-4 sm:px-6'
+
+export function HomeProblem() {
+  const { t } = useLanguage()
+  const p = t.home.problem
+  const icons = [MessagesSquare, Repeat, TrendingUp]
+  return (
+    <section className="border-t border-border py-20 md:py-28">
+      <div className={wrap}>
+        <SectionHeading label={p.label} title={p.title} />
+        <div className="mt-12 grid gap-6 md:grid-cols-3">
+          {p.items.map((item, i) => (
+            <Card key={item.title} icon={icons[i]} title={item.title} body={item.body} />
+          ))}
+        </div>
+        <p className="mx-auto mt-12 max-w-3xl text-center text-pretty text-xl leading-relaxed text-foreground/90 sm:text-2xl">
+          {p.closing}
+        </p>
+      </div>
+    </section>
+  )
+}
+
+export function HomeSolutions() {
+  const { t } = useLanguage()
+  const s = t.home.solutions
+  const icons = [Headphones, LifeBuoy, Network, Receipt, Bot]
+  return (
+    <section id="solutions" className="border-t border-border py-20 md:py-28">
+      <div className={wrap}>
+        <SectionHeading label={s.label} title={s.title} />
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
+          {s.items.map((item, i) => {
+            const Icon = icons[i]
+            return (
+              <Link
+                key={item.title}
+                href={item.href}
+                className={`group flex flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6 transition-colors hover:border-brand/60 lg:col-span-2 ${i >= 3 ? 'lg:col-span-3' : ''}`}
+              >
+                <span className="flex size-10 items-center justify-center rounded-xl border border-border bg-background/60">
+                  <Icon className="size-5 text-brand" aria-hidden="true" />
+                </span>
+                <h3 className="text-lg font-semibold tracking-tight">{item.title}</h3>
+                <p className="flex-1 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
+                <div className="flex flex-wrap gap-1.5">
+                  {item.chips.map((c) => (
+                    <span
+                      key={c}
+                      className="rounded-full border border-border bg-background/60 px-2.5 py-0.5 text-xs text-foreground/80"
+                    >
+                      {c}
+                    </span>
+                  ))}
+                </div>
+                <span className="inline-flex items-center gap-1 text-sm font-medium text-brand">
+                  {s.more}
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                </span>
+              </Link>
+            )
+          })}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export function HomeCase() {
+  const { t } = useLanguage()
+  const c = t.home.caseStudy
+  return (
+    <section id="case" className="scroll-mt-20 border-t border-border py-20 md:py-28">
+      <div className={wrap}>
+        <SectionHeading label={c.label} title={c.title} description={c.body} align="center" />
+        <Video
+          src="/videos/caso-roblante.mp4"
+          poster="/videos/caso-roblante.jpg"
+          title={c.title}
+          className="mx-auto mt-12 max-w-4xl"
+        />
+        <p className="mt-3 text-center text-xs text-muted-foreground">
+          {c.caption} {t.home.videoNote}
+        </p>
+      </div>
+    </section>
+  )
+}
+
+export function HomeGovernance() {
+  const { t } = useLanguage()
+  const g = t.home.governance
+  const icons = [ClipboardCheck, ShieldCheck, ShieldOff, FileSearch]
+  return (
+    <section
+      id="governance"
+      className="scroll-mt-20 border-t border-border bg-[radial-gradient(50%_40%_at_50%_0%,color-mix(in_oklab,var(--brand-2)_14%,transparent),transparent_70%)] py-20 md:py-28"
+    >
+      <div className={wrap}>
+        <SectionHeading label={g.label} title={g.title} description={g.sub} align="center" />
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {g.items.map((item, i) => (
+            <Card key={item.title} icon={icons[i]} title={item.title} body={item.body} />
+          ))}
+        </div>
+        <div className="mx-auto mt-14 max-w-3xl">
+          <h3 className="mb-4 text-center text-lg font-semibold tracking-tight">{g.videoTitle}</h3>
+          <Video src="/videos/fabrica-agentes.mp4" poster="/videos/fabrica-agentes.jpg" title={g.videoTitle} />
+          <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export function HomeStart() {
+  const { t } = useLanguage()
+  const s = t.home.start
+  return (
+    <section className="border-t border-border py-20 md:py-28">
+      <div className={wrap}>
+        <SectionHeading label={s.label} title={s.title} />
+        <ol className="mt-12 grid gap-6 md:grid-cols-3">
+          {s.steps.map((step, i) => (
+            <li key={step.title} className="relative flex flex-col gap-3 rounded-2xl border border-border bg-card/60 p-6">
+              <span className="flex size-8 items-center justify-center rounded-full bg-brand text-sm font-semibold text-primary-foreground">
+                {i + 1}
+              </span>
+              <h3 className="text-lg font-semibold tracking-tight">{step.title}</h3>
+              <p className="text-sm leading-relaxed text-muted-foreground">{step.body}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )
+}
+
+export function HomeModular() {
+  const { t } = useLanguage()
+  const m = t.home.modular
+  return (
+    <section className="border-t border-border py-20 md:py-28">
+      <div className={`${wrap} grid gap-6 md:grid-cols-2`}>
+        <Card icon={Layers} title={m.left.title} body={m.left.body} />
+        <Card icon={Cloud} title={m.right.title} body={m.right.body} />
+      </div>
+    </section>
+  )
+}
+
+export function HomePartnersStrip() {
+  const { t } = useLanguage()
+  const p = t.home.partnersStrip
+  return (
+    <section className="border-t border-border bg-card/40 py-8">
+      <div className={`${wrap} flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left`}>
+        <p className="text-sm text-muted-foreground">{p.text}</p>
+        <Link
+          href="/partners"
+          className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-brand hover:opacity-90"
+        >
+          {p.link}
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </Link>
+      </div>
+    </section>
+  )
+}

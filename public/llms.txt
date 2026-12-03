@@ -1,0 +1,62 @@
+# Canon Platform
+
+> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for mid-size companies, and offered through software factories and consultancies as partners.
+
+Key facts:
+
+- Contact: contact@canonplatform.com
+- Languages: the whole site is available in Spanish (default URLs) and English (add `?lang=en` to any URL).
+- Modular: each product works on its own or integrated with the others.
+- Products come in pairs: "Zero" products only read and diagnose, with no changes to customer systems; "One" products act on those findings, with human approval.
+- Agent governance: agents are created with tests and are not published if they fail them; actions need approval from a person other than the requester; a drifting agent has its permissions cut and its owner is notified; every action is recorded in a history that can't be altered and is metered for cost.
+- Getting started: a read-only diagnosis, with a first report in 48-72 hours.
+
+## Main pages
+
+- [Canon Platform — Your operations, run by AI agents and people. With control.](https://www.canonplatform.com/?lang=en): Serve your customers, resolve incidents and watch your cloud with AI agents that work by your rules. People approve what matters, and everything is recorded.
+- [Workspace — Your call center, run by AI agents and people.](https://www.canonplatform.com/workspace?lang=en): WhatsApp, web, phone and a mobile app in one screen. AI agents handle the simple things, your team takes care of what matters, and every conversation is recorded.
+- [Partners — Built for software factories and consultancies](https://www.canonplatform.com/partners?lang=en): Deliver AI agent products to large, regulated clients without building a control plane from scratch. The trust layer, ready for your brand.
+- [A control plane for AI agents in production](https://www.canonplatform.com/plataforma?lang=en): Orchestrate, govern and observe AI agents with transparent metering, identity-based policies and full traceability from day one.
+
+## ZeroTouch / OneTouch — help desk
+
+- [ZeroTouch — An X-ray of your help desk. Every day.](https://www.canonplatform.com/zerotouch?lang=en): ZeroTouch reads your entire ITSM stack and shows you what repeats, where it stalls, and what it costs you — before it becomes the next ticket.
+- [OneTouch — Knowing what's broken doesn't fix it.](https://www.canonplatform.com/onetouch?lang=en): ZeroTouch gives you the map of your help desk. OneTouch works on every finding — with your approval at every step.
+
+## ZeroDrift / OneDrift — infrastructure and code
+
+- [ZeroDrift — Your infrastructure, finally explainable.](https://www.canonplatform.com/zerodrift?lang=en): ZeroDrift is an AI SRE that reads your cloud, your code, and your ticket history — and answers the questions only your most senior engineer could answer. In seconds, with sources.
+- [OneDrift — Finding the risk doesn't fix it.](https://www.canonplatform.com/onedrift?lang=en): ZeroDrift maps your infrastructure and your code. OneDrift works on every finding — with your approval on every change.
+
+## ZeroSpend / OneSpend — cloud spend
+
+- [ZeroSpend — Your cloud invoice says one thing. Your usage says another.](https://www.canonplatform.com/zerospend?lang=en): ZeroSpend reconciles every invoice line against your actual usage — multicloud, in your currency, even when you buy through a reseller. Every gap, explained.
+- [OneSpend — That overcharge never disputes itself.](https://www.canonplatform.com/onespend?lang=en): ZeroSpend finds the gap between what you were billed and what you actually used. OneSpend builds the dispute with the evidence attached — you review it and you send it.
+
+## ZeroWaste / OneWaste — software licenses and access
+
+- [ZeroWaste — You're paying for software nobody's using.](https://www.canonplatform.com/zerowaste?lang=en): Your Effective License Position, updated every month — not just at renewal time. What today costs weeks of consulting and tens of thousands of dollars, running on its own, continuously, for a fraction of the cost.
+- [OneWaste — Finding the overspend doesn't get it back.](https://www.canonplatform.com/onewaste?lang=en): ZeroWaste shows you where software spend leaks. OneWaste gets it back — with your approval on every move.
+
+## ZeroLag / OneLag — complaints and claims
+
+- [ZeroLag — The deadline passes before anyone notices.](https://www.canonplatform.com/zerolag?lang=en): ZeroLag reads your entire complaints system and finds what repeats, what's about to lapse, and where it comes from — before it escalates.
+- [OneLag — Seeing it in time doesn't resolve it.](https://www.canonplatform.com/onelag?lang=en): ZeroLag finds the pattern. OneLag answers, resolves, and closes every case within the deadline — with your approval.
+
+## En español
+
+- [Canon Platform — Tu operación, atendida por agentes de IA y personas. Con control.](https://www.canonplatform.com/): Atiende a tus clientes, resuelve incidentes y vigila tu nube con agentes de IA que trabajan bajo tus reglas. Lo importante lo aprueba una persona, y todo queda registrado.
+- [Workspace — Tu call center, atendido por agentes de IA y personas.](https://www.canonplatform.com/workspace): WhatsApp, web, teléfono y app móvil en una sola pantalla. Los agentes de IA resuelven lo simple, tu equipo se ocupa de lo importante, y cada conversación queda registrada.
+- [ZeroTouch — Radiografía de tu mesa de ayuda. Todos los días.](https://www.canonplatform.com/zerotouch): ZeroTouch lee tu stack ITSM completo y te muestra qué se repite, dónde se atasca y cuánto te cuesta — antes de que se convierta en el próximo ticket.
+- [ZeroDrift — Tu infraestructura, por fin explicable.](https://www.canonplatform.com/zerodrift): ZeroDrift es un SRE virtual que lee tu nube, tu código y tu historial de tickets — y responde las preguntas que solo tu ingeniero más senior podía responder. En segundos, con fuentes.
+- [ZeroSpend — Tu factura de nube dice una cosa. Tu uso dice otra.](https://www.canonplatform.com/zerospend): ZeroSpend concilia cada línea de tu factura contra tu uso real — multicloud, en tu moneda, incluso si comprás por reseller. Cada diferencia, explicada.
+- [ZeroWaste — Estás pagando por software que nadie usa.](https://www.canonplatform.com/zerowaste): Tu ELP (Effective License Position) actualizado todos los meses, no cada renovación de contrato. Lo que hoy te cuesta semanas de consultoría y decenas de miles de dólares, corriendo solo, en continuo, por una fracción del costo.
+- [ZeroLag — El plazo vence antes de que alguien lo note.](https://www.canonplatform.com/zerolag): ZeroLag lee tu sistema de PQRS completo y detecta lo que se repite, lo que está por vencer y de dónde viene — antes de que escale.
+- [Partners — Pensado para software factories y consultoras](https://www.canonplatform.com/partners): Entrega productos con agentes de IA a clientes grandes y regulados, sin construir un plano de control desde cero. La capa de confianza, lista para tu marca.
+- [Un plano de control para agentes de IA en producción](https://www.canonplatform.com/plataforma): Orquesta, gobierna y observa agentes de IA con medición transparente, políticas basadas en identidad y trazabilidad completa desde el primer día.
+
+## Optional
+
+- [Sitemap](https://www.canonplatform.com/sitemap.xml): every page in both languages
+- [Privacy](https://www.canonplatform.com/privacy)
+- [Terms](https://www.canonplatform.com/terms)
