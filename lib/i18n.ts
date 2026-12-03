@@ -96,31 +96,24 @@ export const content = {
         items: [
           {
             title: "Orchestration",
-            body: "Multi-agent workflows built on graph-based execution, with a multi-model gateway so you're never locked to a single LLM provider.",
+            body: "Agents that work together on graph-based workflows, with a multi-model gateway so you never depend on a single AI provider.",
           },
           {
             title: "Governance",
-            body: "Identity-based policy enforcement on every agent action. Row-level data security. Every decision attributable, every access auditable.",
+            body: "Identity-based permissions on every action. Agents are born with tests, earn autonomy step by step, and a drifting agent is stopped. People approve what matters.",
           },
           {
-            title: "Observability & Metering",
-            body: "Full-trace observability of every agent run, plus transparent, ledger-backed usage metering — so cost and behavior are never a mystery.",
+            title: "Records and metering",
+            body: "What each agent did, who approved it and what it cost, in a ledger-backed history that can't be altered.",
           },
-        ],
-      },
-      factories: {
-        label: "For partners",
-        title: "Built for software factories",
-        body: "Canon Platform lets development shops ship agentic products to enterprise clients without building a control plane from scratch. White-label the trust layer: metering for billing, governance for compliance, observability for support — plus continuity guarantees (code escrow, step-in rights) that let small teams win large, regulated clients.",
-        bullets: [
-          "Transparent usage-based billing out of the box",
-          "Enterprise trust: escrow, auditability, policy enforcement",
-          "Deploy in your cloud or your client's",
         ],
       },
       architecture: {
         label: "Architecture",
         title: "Every layer, in the open",
+        productsLabel: "Products",
+        products: ["Workspace", "ZeroTouch / OneTouch", "ZeroDrift / OneDrift", "ZeroSpend / OneSpend", "ZeroWaste / OneWaste", "ZeroLag / OneLag", "Agent factory"],
+        baseLabel: "Common foundation",
         layers: [
           "Agent Graph Engine",
           "Multi-Model Gateway",
@@ -129,7 +122,7 @@ export const content = {
           "Observability",
           "Metering Ledger",
         ],
-        caption: "Composable by design. Every layer replaceable, every layer inspectable.",
+        caption: "Every product runs on the same foundation, alone or together. Every layer replaceable, every layer inspectable.",
       },
       deployment: {
         label: "Deployment",
@@ -137,11 +130,11 @@ export const content = {
         modes: [
           {
             title: "Canon Platform Cloud",
-            body: "Fully managed. Start in minutes.",
+            body: "As a service. We run it and you start fast.",
           },
           {
-            title: "Your Cloud",
-            body: "Self-hosted in your VPC for regulated industries. Your data never leaves your perimeter.",
+            title: "Your cloud",
+            body: "Installed in your AWS, Azure or Google Cloud account, with your data and your keys. For regulated industries.",
           },
         ],
       },
@@ -254,9 +247,11 @@ export const content = {
       title: "A control plane for AI agents in production",
       sub: "Orchestrate, govern and observe AI agents with transparent metering, identity-based policies and full traceability from day one.",
       integrationsLabel: "Integrations",
-      integrationsTitle: "Works with the agents you already have",
-      integrations: "Connects through MCP with other agents (AWS DevOps Agent, Azure SRE Agent) and exposes its own agents through MCP.",
-      cta: "Request technical access",
+      integrationsTitle: "Works with the agents and systems you already have",
+      integrations: "Connects with other agents through MCP and A2A (for example AWS DevOps Agent or Azure SRE Agent) and exposes its own agents the same way. Third-party agents work under the same rules as yours: permissions, records and a stop if they drift.",
+      systemsLabel: "Connects with",
+      systems: ["Contact center on AWS", "WhatsApp", "CRM", "ITSM (ServiceNow, InvGate, HaloITSM, BMC Helix)", "AWS, Azure, Google Cloud", "GitHub, GitLab, Azure DevOps"],
+      cta: "See the live demo",
     },
     workspacePage: {
       eyebrow: "Workspace · Canon Platform",
@@ -1128,31 +1123,24 @@ export const content = {
         items: [
           {
             title: "Orquestación",
-            body: "Flujos multi-agente con ejecución basada en grafos y un gateway multi-modelo para no depender nunca de un solo proveedor de LLM.",
+            body: "Agentes que trabajan juntos en flujos basados en grafos, con un gateway multi-modelo para no depender nunca de un solo proveedor de IA.",
           },
           {
-            title: "Gobernanza",
-            body: "Aplicación de políticas basada en identidad sobre cada acción de los agentes. Seguridad de datos a nivel de fila. Cada decisión atribuible, cada acceso auditable.",
+            title: "Gobierno",
+            body: "Permisos por identidad sobre cada acción. Los agentes nacen con pruebas, ganan autonomía de a poco y, si se desvían, se los frena. Lo importante lo aprueba una persona.",
           },
           {
-            title: "Observabilidad y Medición",
-            body: "Observabilidad con trazas completas de cada ejecución, más medición de uso transparente respaldada por un ledger — para que costo y comportamiento nunca sean un misterio.",
+            title: "Registro y medición",
+            body: "Qué hizo cada agente, quién lo aprobó y cuánto costó, en un historial respaldado por un ledger que no se puede alterar.",
           },
-        ],
-      },
-      factories: {
-        label: "Para partners",
-        title: "Pensado para software factories",
-        body: "Canon Platform permite a las software factories entregar productos agénticos a clientes enterprise sin construir un plano de control desde cero. La capa de confianza, lista para tu marca: medición para facturar, gobernanza para compliance, observabilidad para soporte — más garantías de continuidad (escrow de código, derechos de step-in) que permiten a equipos chicos ganar clientes grandes y regulados.",
-        bullets: [
-          "Facturación por uso transparente, lista para usar",
-          "Confianza enterprise: escrow, auditabilidad, políticas",
-          "Despliega en tu nube o en la de tu cliente",
         ],
       },
       architecture: {
         label: "Arquitectura",
         title: "Cada capa, a la vista",
+        productsLabel: "Productos",
+        products: ["Workspace", "ZeroTouch / OneTouch", "ZeroDrift / OneDrift", "ZeroSpend / OneSpend", "ZeroWaste / OneWaste", "ZeroLag / OneLag", "Fábrica de agentes"],
+        baseLabel: "Base común",
         layers: [
           "Agent Graph Engine",
           "Multi-Model Gateway",
@@ -1161,7 +1149,7 @@ export const content = {
           "Observability",
           "Metering Ledger",
         ],
-        caption: "Componible por diseño. Cada capa reemplazable, cada capa inspeccionable.",
+        caption: "Todos los productos corren sobre la misma base, solos o integrados. Cada capa reemplazable, cada capa inspeccionable.",
       },
       deployment: {
         label: "Despliegue",
@@ -1169,11 +1157,11 @@ export const content = {
         modes: [
           {
             title: "Canon Platform Cloud",
-            body: "Totalmente gestionado. Empieza en minutos.",
+            body: "Como servicio. Lo operamos nosotros y empiezas rápido.",
           },
           {
-            title: "Tu Nube",
-            body: "Auto-alojado en tu VPC para industrias reguladas. Tus datos nunca salen de tu perímetro.",
+            title: "Tu nube",
+            body: "Instalado en tu cuenta de AWS, Azure o Google Cloud, con tus datos y tus claves. Para industrias reguladas.",
           },
         ],
       },
@@ -1286,9 +1274,11 @@ export const content = {
       title: "Un plano de control para agentes de IA en producción",
       sub: "Orquesta, gobierna y observa agentes de IA con medición transparente, políticas basadas en identidad y trazabilidad completa desde el primer día.",
       integrationsLabel: "Integraciones",
-      integrationsTitle: "Funciona con los agentes que ya tienes",
-      integrations: "Se conecta por MCP con otros agentes (AWS DevOps Agent, Azure SRE Agent) y expone sus propios agentes por MCP.",
-      cta: "Pedir acceso técnico",
+      integrationsTitle: "Funciona con los agentes y sistemas que ya tienes",
+      integrations: "Se conecta con otros agentes por MCP y A2A (por ejemplo AWS DevOps Agent o Azure SRE Agent) y expone sus propios agentes de la misma forma. Los agentes de terceros trabajan bajo las mismas reglas que los tuyos: permisos, registro y freno si se desvían.",
+      systemsLabel: "Se conecta con",
+      systems: ["Centro de contacto en AWS", "WhatsApp", "CRM", "ITSM (ServiceNow, InvGate, HaloITSM, BMC Helix)", "AWS, Azure, Google Cloud", "GitHub, GitLab, Azure DevOps"],
+      cta: "Ver el demo en vivo",
     },
     workspacePage: {
       eyebrow: "Workspace · Canon Platform",

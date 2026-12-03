@@ -17,7 +17,7 @@ export default function PlatformPage() {
         <CanonPillars />
         <CanonArchitecture />
         <PlatformIntegrations />
-        <LeadForm producto="Canon Platform" variante="demo" accent="brand" id="technical-access" />
+        <LeadForm producto="Canon Platform" variante="demo" accent="brand" id="demo" />
       </main>
       <Footer variant="canon" />
     </>

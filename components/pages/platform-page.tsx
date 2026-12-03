@@ -23,7 +23,7 @@ export function PlatformHero() {
           <h1 className="text-balance text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{p.title}</h1>
           <p className="max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">{p.sub}</p>
           <Link
-            href="#technical-access"
+            href="#demo"
             className="inline-flex w-fit items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
           >
             {p.cta}
@@ -48,6 +48,16 @@ export function PlatformIntegrations() {
         <div className="flex flex-col gap-3">
           <SectionHeading label={p.integrationsLabel} title={p.integrationsTitle} />
           <p className="max-w-3xl text-pretty leading-relaxed text-muted-foreground">{p.integrations}</p>
+          <span className="mt-3 text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            {p.systemsLabel}
+          </span>
+          <div className="flex flex-wrap gap-2">
+            {p.systems.map((x) => (
+              <span key={x} className="rounded-full border border-border bg-card/60 px-3 py-1 text-xs text-foreground/85">
+                {x}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

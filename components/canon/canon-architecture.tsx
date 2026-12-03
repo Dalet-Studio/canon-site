@@ -16,7 +16,25 @@ export function CanonArchitecture() {
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <SectionHeading label={architecture.label} title={architecture.title} align="center" />
 
-        <div className="mt-12 flex flex-col items-stretch gap-2 lg:flex-row lg:items-center">
+        <div className="mt-12 rounded-2xl border border-brand/40 bg-brand/5 p-4">
+          <span className="block pb-3 text-center text-[11px] font-medium uppercase tracking-[0.16em] text-brand">
+            {architecture.productsLabel}
+          </span>
+          <div className="flex flex-wrap justify-center gap-2">
+            {architecture.products.map((p) => (
+              <span
+                key={p}
+                className="rounded-full border border-border bg-background/70 px-3 py-1.5 text-sm font-medium"
+              >
+                {p}
+              </span>
+            ))}
+          </div>
+        </div>
+        <span className="mt-6 block text-center text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
+          {architecture.baseLabel}
+        </span>
+        <div className="mt-3 flex flex-col items-stretch gap-2 lg:flex-row lg:items-center">
           {architecture.layers.map((layer, index) => (
             <div key={layer} className="flex flex-1 items-center gap-2">
               <div className="flex-1 rounded-xl border border-border bg-card/60 px-4 py-4 text-center text-sm font-medium tracking-tight">
