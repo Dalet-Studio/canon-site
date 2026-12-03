@@ -21,6 +21,7 @@ import { LeadForm } from '@/components/lead-form'
 import { NextStepBand } from '@/components/next-step-band'
 import { ProductHero } from '@/components/product-hero'
 import { SectionHeading } from '@/components/section-heading'
+import { Video } from '@/components/home/video'
 
 const seesIcons = [Layers, Network, History, Database, Code2]
 const tabIcons = [Users, Activity, GitBranch, ShieldAlert, MessageCircle]
@@ -53,6 +54,25 @@ export function ZeroDriftHero() {
             }
       }
     />
+  )
+}
+
+export function ZeroDriftVideo() {
+  const { t } = useLanguage()
+  const v = t.zerodrift.video
+  return (
+    <section id="video" className="scroll-mt-20 border-t border-border py-20 md:py-28">
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+        <SectionHeading label={v.label} title={v.title} align="center" />
+        <Video
+          src="/videos/zerodrift.mp4"
+          poster="/videos/zerodrift.jpg"
+          title={v.title}
+          className="mx-auto mt-12 max-w-4xl"
+        />
+        <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>
+      </div>
+    </section>
   )
 }
 

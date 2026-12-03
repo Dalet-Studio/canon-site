@@ -9,6 +9,7 @@ import {
   ZeroDriftNextStep,
   ZeroDriftSees,
   ZeroDriftUseCases,
+  ZeroDriftVideo,
 } from '@/components/zerodrift/zerodrift-sections'
 
 export const generateMetadata = seoMetadata('zerodrift')
@@ -19,6 +20,7 @@ export default function ZeroDriftPage() {
       <Nav variant="product" productName="ZeroDrift" />
       <main>
         <ZeroDriftHero />
+        <ZeroDriftVideo />
         <ZeroDriftSees />
         <ZeroDriftUseCases />
         <ZeroDriftMigration />

@@ -398,6 +398,7 @@ export const content = {
     },
 
     zerodrift: {
+      video: { label: "Video", title: "ZeroDrift in two minutes" },
       hero: {
         eyebrow: "ZeroDrift",
         title: "Your infrastructure, finally explainable.",
@@ -1425,6 +1426,7 @@ export const content = {
     },
 
     zerodrift: {
+      video: { label: "Video", title: "ZeroDrift en dos minutos" },
       hero: {
         eyebrow: "ZeroDrift",
         title: "Tu infraestructura, por fin explicable.",
