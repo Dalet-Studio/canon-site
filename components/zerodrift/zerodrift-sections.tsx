@@ -14,6 +14,8 @@ import {
   Network,
   ShieldAlert,
   Users,
+  Target,
+  Plug,
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useLanguage } from '@/components/language-provider'
@@ -23,7 +25,7 @@ import { ProductHero } from '@/components/product-hero'
 import { SectionHeading } from '@/components/section-heading'
 import { Video } from '@/components/home/video'
 
-const seesIcons = [Layers, Network, History, Database, Code2]
+const seesIcons = [Layers, Network, History, Database, Code2, Target]
 const tabIcons = [Users, Activity, GitBranch, ShieldAlert, MessageCircle]
 
 export function ZeroDriftHero() {
@@ -100,6 +102,31 @@ export function ZeroDriftSees() {
             )
           })}
         </ul>
+      </div>
+    </section>
+  )
+}
+
+export function ZeroDriftIntegrations() {
+  const { t } = useLanguage()
+  const it = t.zerodrift.integrations
+  return (
+    <section className="border-t border-border py-20 md:py-28">
+      <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 sm:px-6 md:flex-row md:items-center">
+        <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-card/60">
+          <Plug className="size-6 text-brand" aria-hidden="true" />
+        </span>
+        <div className="flex flex-col gap-4">
+          <SectionHeading label={it.label} title={it.title} />
+          <p className="max-w-3xl text-pretty leading-relaxed text-muted-foreground">{it.body}</p>
+          <div className="flex flex-wrap gap-2">
+            {it.items.map((x) => (
+              <span key={x} className="rounded-full border border-border bg-card/60 px-3 py-1.5 text-sm font-medium">
+                {x}
+              </span>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   )

@@ -4,6 +4,7 @@ import { Nav } from '@/components/nav'
 import {
   ZeroDriftCta,
   ZeroDriftHero,
+  ZeroDriftIntegrations,
   ZeroDriftMaBand,
   ZeroDriftMigration,
   ZeroDriftNextStep,
@@ -22,6 +23,7 @@ export default function ZeroDriftPage() {
         <ZeroDriftHero />
         <ZeroDriftVideo />
         <ZeroDriftSees />
+        <ZeroDriftIntegrations />
         <ZeroDriftUseCases />
         <ZeroDriftMigration />
         <ZeroDriftNextStep />

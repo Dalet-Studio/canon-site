@@ -414,7 +414,14 @@ export const content = {
           "Incident & ticket history",
           "Live data context (read-only)",
           "Source code",
+          "Business layer: goals and priorities, and the systems that support each one",
         ],
+      },
+      integrations: {
+        label: "Integrations",
+        title: "Works with your cloud's agents",
+        body: "ZeroDrift connects through MCP with AWS DevOps Agent, Microsoft's Azure SRE Agent and Google's Gemini Cloud Assist. It gives them the context of your code, your architecture and your business, and uses what they see in day-to-day operations.",
+        items: ["AWS DevOps Agent", "Azure SRE Agent", "Gemini Cloud Assist"],
       },
       useCases: {
         label: "Use cases",
@@ -1442,7 +1449,14 @@ export const content = {
           "Historial de incidentes y tickets",
           "Contexto de datos en vivo (solo lectura)",
           "Código fuente",
+          "Capa de negocio: objetivos y prioridades, y qué sistemas sostienen cada uno",
         ],
+      },
+      integrations: {
+        label: "Integraciones",
+        title: "Trabaja con los agentes de tu nube",
+        body: "ZeroDrift se conecta por MCP con AWS DevOps Agent, con Azure SRE Agent de Microsoft y con Gemini Cloud Assist de Google. Les da el contexto de tu código, tu arquitectura y tu negocio, y usa lo que ellos ven de la operación diaria.",
+        items: ["AWS DevOps Agent", "Azure SRE Agent", "Gemini Cloud Assist"],
       },
       useCases: {
         label: "Casos de uso",
