@@ -180,7 +180,7 @@ export const content = {
           { title: "Bring order to the help desk", body: "See what repeats in your tickets, what's misclassified and what to automate first.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
           { title: "Understand your systems", body: "A living map of your cloud, your code and your legacy systems. Before a change, you know what breaks.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
           { title: "Pay only for what you use in cloud and licenses", body: "Reconcile every invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
-          { title: "Build your own agents, governed", body: "Describe the agent you need in one sentence. It's born with its tests, and if it doesn't pass them, it isn't published.", chips: ["Agent factory"], href: "#governance" },
+          { title: "Build your own agents, governed", body: "Describe the agent you need in one sentence. It's born with its tests, and if it doesn't pass them, it isn't published.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
         ],
       },
       caseStudy: {
@@ -291,6 +291,25 @@ export const content = {
       governance: "Every agent in Workspace, ours or yours, works under Canon Platform's rules: tests before going live, permissions people approve, and a record of every action.",
       governanceLink: "See how agents are governed",
     },
+    factoryPage: {
+      eyebrow: "Agent factory · Canon Platform",
+      title: "Build your own agents. Governed from day one.",
+      sub: "Describe the agent you need in one sentence. The factory builds it with its tools and its tests, and if it doesn't pass them, it isn't published.",
+      watch: "Watch the video (2 min)",
+      primary: "See the live demo",
+      videoTitle: "How an agent is born",
+      stepsLabel: "How an agent is born",
+      stepsTitle: "From a description to production, with tests",
+      steps: [
+        { title: "Specification", body: "Start from an example, a form or a single sentence: what the agent does, which tools it may use and which questions it must answer correctly." },
+        { title: "Generation", body: "In seconds, the factory builds the complete agent on the same foundation as Canon's own agents: code, instructions, tools and test cases." },
+        { title: "Quality gate", body: "The agent answers reference questions. If it doesn't pass, it doesn't ship." },
+        { title: "Publication", body: "It joins the catalog with its version, its tools and its quality result, just like every other agent." },
+      ],
+      afterLabel: "After it's published",
+      afterTitle: "It keeps working under your rules",
+      reviewNote: "Nothing touches the platform until a person reviews the preview and decides to move ahead.",
+    },
     zerotouch: {
       hero: {
         eyebrow: "ZeroTouch · part of Suite Zero",
@@ -350,7 +369,7 @@ export const content = {
       },
       integrations: {
         title: "Works with your ITSM",
-        items: ["ServiceNow", "InvGate", "and more"],
+        items: ["ServiceNow", "InvGate", "HaloITSM", "BMC Helix", "and more"],
       },
       benefits: {
         label: "Benefits",
@@ -1192,7 +1211,7 @@ export const content = {
           { title: "Ordenar la mesa de ayuda", body: "Entiende qué se repite en tus tickets, qué está mal clasificado y qué conviene automatizar primero.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
           { title: "Entender tus sistemas", body: "Un mapa vivo de tu nube, tu código y tus sistemas de legado. Antes de un cambio, sabes qué se rompe.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
           { title: "Pagar lo justo en nube y licencias", body: "Concilia cada factura contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
-          { title: "Crear tus propios agentes, gobernados", body: "Describe en una frase el agente que necesitas. Nace con sus pruebas, y si no las pasa, no se publica.", chips: ["Fábrica de agentes"], href: "#governance" },
+          { title: "Crear tus propios agentes, gobernados", body: "Describe en una frase el agente que necesitas. Nace con sus pruebas, y si no las pasa, no se publica.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
         ],
       },
       caseStudy: {
@@ -1303,6 +1322,25 @@ export const content = {
       governance: "Todos los agentes de Workspace, los nuestros y los tuyos, trabajan bajo las reglas de Canon Platform: pruebas antes de salir, permisos que aprueban personas y registro de cada acción.",
       governanceLink: "Ver cómo se gobiernan los agentes",
     },
+    factoryPage: {
+      eyebrow: "Fábrica de agentes · Canon Platform",
+      title: "Crea tus propios agentes. Gobernados desde el primer día.",
+      sub: "Describe en una frase el agente que necesitas. La fábrica lo arma con sus herramientas y sus pruebas, y si no las pasa, no se publica.",
+      watch: "Ver el video (2 min)",
+      primary: "Ver el demo en vivo",
+      videoTitle: "Cómo nace un agente",
+      stepsLabel: "Cómo nace un agente",
+      stepsTitle: "De una descripción a producción, con pruebas",
+      steps: [
+        { title: "Especificación", body: "Partes de un ejemplo, un formulario o una frase: qué hace el agente, qué herramientas puede usar y qué preguntas tiene que saber responder." },
+        { title: "Generación", body: "En segundos, la fábrica arma el agente completo sobre la misma base que los agentes de Canon: código, instrucciones, herramientas y casos de prueba." },
+        { title: "Compuerta de calidad", body: "El agente responde preguntas de referencia. Si no las pasa, no sale." },
+        { title: "Publicación", body: "Queda en el catálogo con su versión, sus herramientas y su resultado de calidad, igual que el resto de los agentes." },
+      ],
+      afterLabel: "Después de publicar",
+      afterTitle: "Sigue trabajando bajo tus reglas",
+      reviewNote: "Nada toca la plataforma hasta que una persona revisa la vista previa y decide seguir adelante.",
+    },
     zerotouch: {
       hero: {
         eyebrow: "ZeroTouch · parte de Suite Zero",
@@ -1362,7 +1400,7 @@ export const content = {
       },
       integrations: {
         title: "Funciona con tu ITSM",
-        items: ["ServiceNow", "InvGate", "y más"],
+        items: ["ServiceNow", "InvGate", "HaloITSM", "BMC Helix", "y más"],
       },
       benefits: {
         label: "Beneficios",

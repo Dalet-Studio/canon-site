@@ -42,6 +42,11 @@ export const PAGES = {
     priority: 0.9,
     copy: (d: Dictionary): Copy => ({ name: 'Workspace', title: `Workspace — ${d.workspacePage.title}`, description: d.workspacePage.sub }),
   },
+  fabrica: {
+    path: '/fabrica-de-agentes',
+    priority: 0.9,
+    copy: (d: Dictionary): Copy => ({ name: d.shared.nav.agentFactory, title: `${d.shared.nav.agentFactory} — ${d.factoryPage.title}`, description: d.factoryPage.sub }),
+  },
   zerotouch: { path: '/zerotouch', priority: 0.8, copy: product('ZeroTouch', (d) => d.zerotouch.hero) },
   onetouch: { path: '/onetouch', priority: 0.6, copy: product('OneTouch', (d) => d.onetouch.hero) },
   zerodrift: { path: '/zerodrift', priority: 0.8, copy: product('ZeroDrift', (d) => d.zerodrift.hero) },

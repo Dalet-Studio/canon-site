@@ -7,18 +7,6 @@ import { Nav } from '@/components/nav'
 import { Footer } from '@/components/footer'
 import { NextStepBand } from '@/components/next-step-band'
 
-function ComingSoonBadge({ label }: { label: string }) {
-  return (
-    <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-brand-3/40 bg-brand-3/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.16em] text-brand-3">
-      <span
-        aria-hidden="true"
-        className="size-1.5 rounded-full bg-brand-3 shadow-[0_0_8px_2px_color-mix(in_oklab,var(--brand-3)_60%,transparent)]"
-      />
-      {label}
-    </span>
-  )
-}
-
 const whatIcons = [Ghost, Users, BellRing]
 
 export function ZeroWastePage() {
@@ -32,7 +20,7 @@ export function ZeroWastePage() {
         variant="product"
         productName="ZeroWaste"
         accent="brand-3"
-        ctaLabel={nav.joinWaitlist}
+        ctaLabel={nav.requestDemo}
         ctaHref="#demo"
       />
       <main>
@@ -55,7 +43,6 @@ export function ZeroWastePage() {
                 {z.suite}
               </span>
             </div>
-            <ComingSoonBadge label={z.badge} />
             <h1 className="max-w-4xl text-balance text-4xl font-semibold leading-[1.07] tracking-tight sm:text-5xl md:text-[3.2rem]">
               {z.hero.title}
             </h1>
@@ -65,7 +52,7 @@ export function ZeroWastePage() {
           </div>
         </section>
 
-        <LeadForm producto="ZeroWaste" variante="waitlist" accent="brand-3" />
+        <LeadForm producto="ZeroWaste" variante="demo" accent="brand-3" />
 
         {/* What it does */}
         <section id="how" className="scroll-mt-16 border-t border-border py-20 md:py-28">

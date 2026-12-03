@@ -86,7 +86,7 @@ export function Footer({ variant = 'canon' }: { variant?: 'canon' | 'product' })
                     {nav.governed}
                   </span>
                   <Link
-                    href="/#governance"
+                    href="/fabrica-de-agentes"
                     className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
                   >
                     <span className="size-1.5 shrink-0 rounded-full bg-brand-2" aria-hidden="true" />

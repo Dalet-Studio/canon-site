@@ -38,7 +38,7 @@ export const PRODUCT_CATALOG: Record<Product, ProductConfig> = {
   Workspace: { nombre: 'Workspace', demo: true },
   ZeroTouch: { nombre: 'ZeroTouch', demo: true, pdfUrl: '/materiales/zerotouch-onetouch.pdf' },
   ZeroDrift: { nombre: 'ZeroDrift', demo: true, pdfUrl: '/materiales/zerodrift-onedrift.pdf' },
-  ZeroWaste: { nombre: 'ZeroWaste', demo: false, pdfUrl: '/materiales/zerowaste-onewaste.pdf' },
+  ZeroWaste: { nombre: 'ZeroWaste', demo: true, pdfUrl: '/materiales/zerowaste-onewaste.pdf' },
   ZeroSpend: { nombre: 'ZeroSpend', demo: true, pdfUrl: '/materiales/zerospend-onespend.pdf' },
   ZeroLag: { nombre: 'ZeroLag', demo: true, pdfUrl: '/materiales/zerolag-onelag.pdf' },
   OneSpend: { nombre: 'OneSpend', demo: true, pdfUrl: '/materiales/zerospend-onespend.pdf' },

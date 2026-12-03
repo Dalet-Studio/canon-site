@@ -153,7 +153,7 @@ export function Nav({
                         {nav.governed}
                       </span>
                       <Link
-                        href="/#governance"
+                        href="/fabrica-de-agentes"
                         className="flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-sm text-popover-foreground transition-colors hover:bg-accent"
                       >
                         <span className="size-1.5 shrink-0 rounded-full bg-brand-2" aria-hidden="true" />
@@ -279,7 +279,7 @@ export function Nav({
                   )
                 })}
                 <Link
-                  href="/#governance"
+                  href="/fabrica-de-agentes"
                   onClick={() => setMobileOpen(false)}
                   className="flex items-center justify-between border-b border-border/60 px-1 py-2.5 text-sm"
                 >
