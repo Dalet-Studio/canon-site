@@ -165,7 +165,8 @@ export const content = {
         label: "The problem",
         title: "Your team fights fires every day",
         items: [
-          { title: "The same questions, all day", body: "Your support team answers the same things on WhatsApp, web and phone." },
+          { title: "The call center can't keep up", body: "The same questions arrive on WhatsApp, web and phone, and your team answers the same things all day." },
+          { title: "Processes run on copy and paste", body: "Data entry, approvals and follow-ups are done by hand, and everyone does them their own way." },
           { title: "Incidents keep coming back", body: "Your help desk solves the same problem under different names, again and again." },
           { title: "The bill grows and no one knows why", body: "Cloud and licenses grow every month, and it's hard to see what's left over." },
         ],
@@ -176,11 +177,11 @@ export const content = {
         title: "Start with what hurts most",
         more: "Learn more",
         items: [
-          { title: "Serve your customers", body: "An integrated call center, built to measure: WhatsApp, web and phone in one screen, handled by AI agents, people, or both.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
+          { title: "A call center run by agents and people", body: "An integrated call center, built to measure: WhatsApp, web and phone in one screen, handled by AI agents, people, or both.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
           { title: "Bring order to the help desk", body: "See what repeats in your tickets, what's misclassified and what to automate first.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
           { title: "Understand your systems", body: "A living map of your cloud, your code and your legacy systems. Before a change, you know what breaks.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
           { title: "Pay only for what you use in cloud and licenses", body: "Reconcile every invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
-          { title: "Build your own agents, governed", body: "Describe the agent you need in one sentence. It's born with its tests, and if it doesn't pass them, it isn't published.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
+          { title: "Automate your processes with governed agents", body: "Describe in one sentence the agent a process needs. It's born with its tests, works by your rules, and a person approves what matters.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
         ],
       },
       caseStudy: {
@@ -1196,7 +1197,8 @@ export const content = {
         label: "El problema",
         title: "Tu equipo apaga incendios todos los días",
         items: [
-          { title: "Las mismas preguntas, todo el día", body: "Tu equipo de atención responde lo mismo por WhatsApp, web y teléfono." },
+          { title: "El call center no da abasto", body: "Las mismas preguntas llegan por WhatsApp, web y teléfono, y tu equipo responde lo mismo todo el día." },
+          { title: "Los procesos dependen de copiar y pegar", body: "Cargas, aprobaciones y seguimientos se hacen a mano, y cada persona los hace a su manera." },
           { title: "Los incidentes se repiten", body: "La mesa de ayuda resuelve el mismo problema con distintos nombres, una y otra vez." },
           { title: "La factura sube y nadie sabe por qué", body: "La nube y las licencias crecen cada mes, y es difícil ver qué sobra." },
         ],
@@ -1207,11 +1209,11 @@ export const content = {
         title: "Empieza por lo que más te duele",
         more: "Ver más",
         items: [
-          { title: "Atender a tus clientes", body: "Un call center integrado y armado a medida: WhatsApp, web y teléfono en una sola pantalla, atendido por agentes de IA, personas o los dos juntos.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
+          { title: "Un call center con agentes y personas", body: "Un call center integrado y armado a medida: WhatsApp, web y teléfono en una sola pantalla, atendido por agentes de IA, personas o los dos juntos.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
           { title: "Ordenar la mesa de ayuda", body: "Entiende qué se repite en tus tickets, qué está mal clasificado y qué conviene automatizar primero.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
           { title: "Entender tus sistemas", body: "Un mapa vivo de tu nube, tu código y tus sistemas de legado. Antes de un cambio, sabes qué se rompe.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
           { title: "Pagar lo justo en nube y licencias", body: "Concilia cada factura contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
-          { title: "Crear tus propios agentes, gobernados", body: "Describe en una frase el agente que necesitas. Nace con sus pruebas, y si no las pasa, no se publica.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
+          { title: "Automatizar tus procesos con agentes gobernados", body: "Describe en una frase el agente que necesita un proceso. Nace con sus pruebas, trabaja bajo tus reglas y lo importante lo aprueba una persona.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
         ],
       },
       caseStudy: {

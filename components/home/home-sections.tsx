@@ -18,6 +18,7 @@ import {
   ShieldCheck,
   ShieldOff,
   TrendingUp,
+  Workflow,
   type LucideIcon,
 } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
@@ -41,12 +42,12 @@ const wrap = 'mx-auto w-full max-w-6xl px-4 sm:px-6'
 export function HomeProblem() {
   const { t } = useLanguage()
   const p = t.home.problem
-  const icons = [MessagesSquare, Repeat, TrendingUp]
+  const icons = [MessagesSquare, Workflow, Repeat, TrendingUp]
   return (
     <section className="border-t border-border py-20 md:py-28">
       <div className={wrap}>
         <SectionHeading label={p.label} title={p.title} />
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {p.items.map((item, i) => (
             <Card key={item.title} icon={icons[i]} title={item.title} body={item.body} />
           ))}
