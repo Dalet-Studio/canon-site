@@ -54,6 +54,26 @@ function loadCalendly(): Promise<void> {
   return scriptPromise
 }
 
+/** Opens the Calendly popup (prefilled when name/email are given); falls back to a new tab. */
+export async function openCalendly(prefill?: { name?: string; email?: string }) {
+  const url = new URL(CALENDLY_URL)
+  if (prefill?.name) url.searchParams.set('name', prefill.name)
+  if (prefill?.email) url.searchParams.set('email', prefill.email)
+  try {
+    await loadCalendly()
+    const calendly = (
+      window as unknown as { Calendly?: { initPopupWidget: (opts: { url: string }) => void } }
+    ).Calendly
+    if (calendly?.initPopupWidget) {
+      calendly.initPopupWidget({ url: url.toString() })
+      return
+    }
+    throw new Error('calendly unavailable')
+  } catch {
+    window.open(url.toString(), '_blank', 'noopener,noreferrer')
+  }
+}
+
 export function CalendlyPopupButton({
   className,
   children,

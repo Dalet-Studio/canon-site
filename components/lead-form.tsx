@@ -6,6 +6,7 @@ import { CheckCircle2 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useLanguage } from '@/components/language-provider'
 import { isFreeEmailDomain } from '@/lib/free-email-domains'
+import { openCalendly } from '@/components/calendly-popup-button'
 import type { Product } from '@/lib/product-catalog'
 import { DEFAULT_LEAD_TYPE, WAITLIST_LEAD_TYPE, getLeadOrigin } from '@/lib/lead-origin'
 
@@ -16,14 +17,14 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const COPY = {
   es: {
     demo: {
-      title: 'Ver el demo en vivo',
-      text: 'Te enviamos el acceso por correo, junto con la hoja del producto.',
-      notice:
-        'Te enviamos el acceso al demo y la hoja del producto por correo. También podemos escribirte para coordinar una demostración en vivo.',
-      button: 'Enviar acceso',
-      successTitle: 'Revisa tu correo',
+      title: 'Agenda una entrevista',
+      text: '30 minutos para entender tu caso y mostrarte la plataforma funcionando con un ejemplo como el tuyo.',
+      notice: 'Después de enviar, eliges el día y la hora en el calendario.',
+      button: 'Elegir día y hora',
+      successTitle: 'Elige tu horario',
       successText:
-        'Te enviamos el acceso al demo y la hoja del producto. Si no llega en unos minutos, revisa la carpeta de spam.',
+        'Se abrió el calendario para que elijas el día y la hora. Si no lo ves, usa el botón de abajo.',
+      reopen: 'Abrir el calendario',
     },
     waitlist: {
       title: 'Únete a la lista de espera',
@@ -33,6 +34,7 @@ const COPY = {
       button: 'Únete a la lista de espera',
       successTitle: 'Revisa tu correo',
       successText: 'Te enviamos la hoja del producto. Te avisamos apenas esté disponible.',
+      reopen: '',
     },
     name: 'Nombre',
     namePlaceholder: 'Ada Lovelace',
@@ -47,14 +49,14 @@ const COPY = {
   },
   en: {
     demo: {
-      title: 'See the live demo',
-      text: "We'll email you the access, along with the product sheet.",
-      notice:
-        "We'll email you the demo access and the product sheet. We may also reach out to schedule a live walkthrough.",
-      button: 'Send my access',
-      successTitle: 'Check your email',
+      title: 'Book a meeting',
+      text: '30 minutes to understand your case and show you the platform working on an example like yours.',
+      notice: "After you submit, you'll pick a day and time on the calendar.",
+      button: 'Pick a day and time',
+      successTitle: 'Pick your time',
       successText:
-        "We've sent your demo access and the product sheet. If it doesn't arrive within a few minutes, check your spam folder.",
+        "The calendar opened so you can pick a day and time. If you don't see it, use the button below.",
+      reopen: 'Open the calendar',
     },
     waitlist: {
       title: 'Join the waitlist',
@@ -64,6 +66,7 @@ const COPY = {
       button: 'Join the waitlist',
       successTitle: 'Check your email',
       successText: "We've sent you the product sheet. We'll let you know as soon as it's available.",
+      reopen: '',
     },
     name: 'Name',
     namePlaceholder: 'Ada Lovelace',
@@ -139,6 +142,28 @@ export function LeadForm({
       return
     }
     setStatus('submitting')
+    if (variante === 'demo') {
+      // Meeting request: notify the team, then let the visitor pick a slot in Calendly.
+      try {
+        await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: name.trim(),
+            email: email.trim(),
+            product: producto,
+            lang,
+            origen: resolvedOrigen,
+            message: 'Pidió agendar una entrevista',
+          }),
+        })
+      } catch {
+        // The calendar still opens; the booking itself reaches the team through Calendly.
+      }
+      setStatus('success')
+      openCalendly({ name: name.trim(), email: email.trim() })
+      return
+    }
     try {
       const res = await fetch('/api/access', {
         method: 'POST',
@@ -179,6 +204,18 @@ export function LeadForm({
             <CheckCircle2 className={cn('size-7', classes.icon)} aria-hidden="true" />
             <h3 className="text-lg font-semibold">{variantCopy.successTitle}</h3>
             <p className="text-sm leading-relaxed text-muted-foreground">{variantCopy.successText}</p>
+            {variante === 'demo' && (
+              <button
+                type="button"
+                onClick={() => openCalendly({ name: name.trim(), email: email.trim() })}
+                className={cn(
+                  'mt-1 inline-flex items-center justify-center rounded-full px-5 py-2 text-sm font-medium transition-opacity hover:opacity-90',
+                  classes.button,
+                )}
+              >
+                {variantCopy.reopen}
+              </button>
+            )}
           </div>
         ) : (
           <form
