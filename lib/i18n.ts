@@ -403,7 +403,7 @@ export const content = {
         eyebrow: "ZeroDrift",
         title: "Your infrastructure, finally explainable.",
         sub: "ZeroDrift is an AI SRE that reads your cloud, your code, and your ticket history — and answers the questions only your most senior engineer could answer. In seconds, with sources.",
-        primary: "Request a demo",
+        primary: "Get your first diagnosis",
       },
       sees: {
         label: "Context",
@@ -1431,7 +1431,7 @@ export const content = {
         eyebrow: "ZeroDrift",
         title: "Tu infraestructura, por fin explicable.",
         sub: "ZeroDrift es un SRE virtual que lee tu nube, tu código y tu historial de tickets — y responde las preguntas que solo tu ingeniero más senior podía responder. En segundos, con fuentes.",
-        primary: "Solicitar demo",
+        primary: "Pide tu primer diagnóstico",
       },
       sees: {
         label: "Contexto",

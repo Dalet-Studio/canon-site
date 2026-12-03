@@ -89,7 +89,7 @@ export function ZeroTouchPrinciple() {
 }
 
 export function ZeroTouchCta() {
-  return <LeadForm producto="ZeroTouch" variante="demo" accent="brand-3" />
+  return <LeadForm producto="ZeroTouch" variante="diagnosis" accent="brand-3" />
 }
 
 export function ZeroTouchHow() {

@@ -230,7 +230,7 @@ export function ZeroDriftNextStep() {
 }
 
 export function ZeroDriftCta() {
-  return <LeadForm producto="ZeroDrift" variante="demo" accent="brand" />
+  return <LeadForm producto="ZeroDrift" variante="diagnosis" accent="brand" />
 }
 
 export function ZeroDriftMaBand() {

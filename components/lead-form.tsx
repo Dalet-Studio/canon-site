@@ -10,7 +10,7 @@ import { openCalendly } from '@/components/calendly-popup-button'
 import type { Product } from '@/lib/product-catalog'
 import { DEFAULT_LEAD_TYPE, WAITLIST_LEAD_TYPE, getLeadOrigin } from '@/lib/lead-origin'
 
-export type LeadFormVariant = 'demo' | 'waitlist'
+export type LeadFormVariant = 'demo' | 'diagnosis' | 'waitlist'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -20,6 +20,16 @@ const COPY = {
       title: 'Agenda una entrevista',
       text: '30 minutos para entender tu caso y mostrarte la plataforma funcionando con un ejemplo como el tuyo.',
       notice: 'Después de enviar, eliges el día y la hora en el calendario.',
+      button: 'Elegir día y hora',
+      successTitle: 'Elige tu horario',
+      successText:
+        'Se abrió el calendario para que elijas el día y la hora. Si no lo ves, usa el botón de abajo.',
+      reopen: 'Abrir el calendario',
+    },
+    diagnosis: {
+      title: 'Pide tu primer diagnóstico',
+      text: 'Conectamos en modo solo lectura, sin tocar nada, y en 48-72 horas tienes el primer informe. Empezamos con una charla de 30 minutos para coordinar el acceso.',
+      notice: 'Después de enviar, eliges el día y la hora de la charla en el calendario.',
       button: 'Elegir día y hora',
       successTitle: 'Elige tu horario',
       successText:
@@ -52,6 +62,16 @@ const COPY = {
       title: 'Book a meeting',
       text: '30 minutes to understand your case and show you the platform working on an example like yours.',
       notice: "After you submit, you'll pick a day and time on the calendar.",
+      button: 'Pick a day and time',
+      successTitle: 'Pick your time',
+      successText:
+        "The calendar opened so you can pick a day and time. If you don't see it, use the button below.",
+      reopen: 'Open the calendar',
+    },
+    diagnosis: {
+      title: 'Get your first diagnosis',
+      text: "We connect read-only, without touching anything, and you get the first report in 48-72 hours. We start with a 30-minute call to set up access.",
+      notice: "After you submit, you'll pick a day and time for the call on the calendar.",
       button: 'Pick a day and time',
       successTitle: 'Pick your time',
       successText:
@@ -142,7 +162,7 @@ export function LeadForm({
       return
     }
     setStatus('submitting')
-    if (variante === 'demo') {
+    if (variante !== 'waitlist') {
       // Meeting request: notify the team, then let the visitor pick a slot in Calendly.
       try {
         await fetch('/api/contact', {
@@ -154,7 +174,7 @@ export function LeadForm({
             product: producto,
             lang,
             origen: resolvedOrigen,
-            message: 'Pidió agendar una entrevista',
+            message: variante === 'diagnosis' ? 'Pidió un diagnóstico' : 'Pidió agendar una entrevista',
           }),
         })
       } catch {
@@ -204,7 +224,7 @@ export function LeadForm({
             <CheckCircle2 className={cn('size-7', classes.icon)} aria-hidden="true" />
             <h3 className="text-lg font-semibold">{variantCopy.successTitle}</h3>
             <p className="text-sm leading-relaxed text-muted-foreground">{variantCopy.successText}</p>
-            {variante === 'demo' && (
+            {variante !== 'waitlist' && (
               <button
                 type="button"
                 onClick={() => openCalendly({ name: name.trim(), email: email.trim() })}
