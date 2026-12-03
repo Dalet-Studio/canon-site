@@ -4,6 +4,7 @@ import Link from 'next/link'
 import {
   ArrowRight,
   Bot,
+  Check,
   ClipboardCheck,
   Cloud,
   FileSearch,
@@ -111,8 +112,8 @@ export function HomeCase() {
       <div className={wrap}>
         <SectionHeading label={c.label} title={c.title} description={c.body} align="center" />
         <Video
-          src="/videos/caso-roblante.mp4"
-          poster="/videos/caso-roblante.jpg"
+          src="/videos/plataforma.mp4"
+          poster="/videos/plataforma.jpg"
           title={c.title}
           className="mx-auto mt-12 max-w-4xl"
         />
@@ -154,20 +155,34 @@ export function HomeStart() {
   const { t } = useLanguage()
   const s = t.home.start
   return (
-    <section className="border-t border-border py-20 md:py-28">
+    <section id="how" className="scroll-mt-20 border-t border-border py-20 md:py-28">
       <div className={wrap}>
-        <SectionHeading label={s.label} title={s.title} />
-        <ol className="mt-12 grid gap-6 md:grid-cols-3">
-          {s.steps.map((step, i) => (
-            <li key={step.title} className="relative flex flex-col gap-3 rounded-2xl border border-border bg-card/60 p-6">
-              <span className="flex size-8 items-center justify-center rounded-full bg-brand text-sm font-semibold text-primary-foreground">
-                {i + 1}
-              </span>
-              <h3 className="text-lg font-semibold tracking-tight">{step.title}</h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">{step.body}</p>
-            </li>
-          ))}
-        </ol>
+        <SectionHeading label={s.label} title={s.title} description={s.sub} />
+        <div className="mt-12 grid gap-10 lg:grid-cols-[1.2fr_1fr]">
+          <ol className="flex flex-col gap-3">
+            {s.steps.map((step, i) => (
+              <li key={step.title} className="flex gap-4 rounded-2xl border border-border bg-card/60 p-5">
+                <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-brand text-sm font-semibold text-primary-foreground">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <div className="flex flex-col gap-1">
+                  <h3 className="text-base font-semibold tracking-tight">{step.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">{step.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <ul className="flex flex-col justify-center gap-3">
+            {s.checks.map((c) => (
+              <li key={c} className="flex items-start gap-3 rounded-2xl border border-border bg-background/60 p-5">
+                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brand/15">
+                  <Check className="size-3 text-brand" aria-hidden="true" />
+                </span>
+                <span className="text-sm leading-relaxed text-foreground/90">{c}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   )

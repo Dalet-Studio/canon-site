@@ -158,7 +158,7 @@ export const content = {
         sub: "Serve your customers, resolve incidents and watch your cloud with AI agents that work by your rules. People approve what matters, and everything is recorded.",
         watch: "Watch the video (3 min)",
         primary: "Get a diagnosis",
-        badges: ["As a service or in your cloud", "Read-only to start", "First report in 48-72 hours"],
+        badges: ["As a service or in your cloud"],
         close: "Close video",
       },
       problem: {
@@ -202,12 +202,19 @@ export const content = {
         videoTitle: "How an agent is born",
       },
       start: {
-        label: "Getting started",
-        title: "A diagnosis in 48-72 hours, nothing to install",
+        label: "How we work",
+        title: "One process working first. Then the next one.",
+        sub: "It's not software we hand over and walk away from. We choose together where to start, put it to work on real cases and measure the before and after.",
         steps: [
-          { title: "Connect read-only", body: "Your ticketing system, your cloud or your contact center. We don't touch anything." },
-          { title: "Get the diagnosis", body: "What repeats, what's left over, what to automate, with figures and sources." },
-          { title: "Decide what's next", body: "Turn on one product or the full suite, at your pace." },
+          { title: "Map", body: "We look at your processes and where time and money go: customer service, help desk, systems or spend." },
+          { title: "Choose", body: "Together, we pick where to start: what pays off first." },
+          { title: "Launch", body: "We turn on the product or build the agent, connected to your systems and with the tests it must pass." },
+          { title: "Measure and iterate", body: "We test it with real cases, correct it and measure it. It earns autonomy over time, and we move on to the next one." },
+        ],
+        checks: [
+          "We start with a free 30-minute conversation.",
+          "Priorities, scope and budget are agreed before we start.",
+          "For the help desk and infrastructure, a read-only diagnosis with ZeroTouch or ZeroDrift: first report in 48-72 hours.",
         ],
       },
       modular: {
@@ -1163,7 +1170,7 @@ export const content = {
         sub: "Atiende a tus clientes, resuelve incidentes y vigila tu nube con agentes de IA que trabajan bajo tus reglas. Lo importante lo aprueba una persona, y todo queda registrado.",
         watch: "Ver el video (3 min)",
         primary: "Pedir un diagnóstico",
-        badges: ["Como servicio o en tu nube", "Solo lectura para empezar", "Primer informe en 48-72 horas"],
+        badges: ["Como servicio o en tu nube"],
         close: "Cerrar video",
       },
       problem: {
@@ -1207,12 +1214,19 @@ export const content = {
         videoTitle: "Cómo nace un agente",
       },
       start: {
-        label: "Cómo empezar",
-        title: "Un diagnóstico en 48-72 horas, sin instalar nada",
+        label: "Cómo trabajamos",
+        title: "Un proceso funcionando primero. Después, el siguiente.",
+        sub: "No es un software que te entregamos cerrado. Elegimos juntos por dónde empezar, lo ponemos a trabajar con casos reales y medimos el antes y el después.",
         steps: [
-          { title: "Conectas en modo solo lectura", body: "Tu sistema de tickets, tu nube o tu centro de contacto. No tocamos nada." },
-          { title: "Recibes el diagnóstico", body: "Qué se repite, qué sobra, qué conviene automatizar, con cifras y fuentes." },
-          { title: "Decides por dónde seguir", body: "Activas un producto o la suite completa, a tu ritmo." },
+          { title: "Mapear", body: "Vemos tus procesos y dónde se va el tiempo y la plata: atención, mesa de ayuda, sistemas o gasto." },
+          { title: "Elegir", body: "Juntos, elegimos por dónde empezar: lo que más rinde primero." },
+          { title: "Poner en marcha", body: "Activamos el producto o creamos el agente, conectado a tus sistemas y con las pruebas que tiene que pasar." },
+          { title: "Medir e iterar", body: "Lo probamos con casos reales, lo corregimos y lo medimos. Con el tiempo gana autonomía, y vamos por el siguiente." },
+        ],
+        checks: [
+          "Empezamos con una charla de 30 minutos, sin costo.",
+          "Prioridades, alcance y presupuesto se acuerdan antes de empezar.",
+          "Para la mesa de ayuda y la infraestructura, un diagnóstico de solo lectura con ZeroTouch o ZeroDrift: primer informe en 48-72 horas.",
         ],
       },
       modular: {
@@ -1469,7 +1483,7 @@ export const content = {
         submitting: "Sumándote…",
         successTitle: "Estás en la lista",
         successBody: "Te avisamos apenas ZeroWaste esté disponible.",
-        error: "Ingresá un email válido.",
+        error: "Ingresa un email válido.",
       },
       what: {
         label: "Qué hace",
@@ -1534,7 +1548,7 @@ export const content = {
         submitting: "Enviando…",
         successTitle: "Pedido recibido",
         successBody: "Gracias — te contactamos para coordinar tu primer informe de diagnóstico.",
-        error: "Ingresá tu nombre y un email de trabajo válido.",
+        error: "Ingresa tu nombre y un email de trabajo válido.",
       },
       pain: "Hay reclamos que ya se resolvieron antes, con otro número de caso y las mismas palabras. Hay plazos de respuesta que se vencen sin que nadie lo note hasta que ya es tarde. Hay un patrón detrás de cada queja repetida, y hoy nadie lo está mirando.",
       principle: {
@@ -1605,16 +1619,16 @@ export const content = {
       hero: {
         eyebrow: "ZeroSpend",
         title: "Tu factura de nube dice una cosa. Tu uso dice otra.",
-        sub: "ZeroSpend concilia cada línea de tu factura contra tu uso real — multicloud, en tu moneda, incluso si comprás por reseller. Cada diferencia, explicada.",
-        secondaryCta: "Agendá una demo",
+        sub: "ZeroSpend concilia cada línea de tu factura contra tu uso real — multicloud, en tu moneda, incluso si compras por reseller. Cada diferencia, explicada.",
+        secondaryCta: "Agenda una demo",
         reassurance: "Primer informe de conciliación en 48-72 hs",
         namePlaceholder: "Tu nombre",
         emailPlaceholder: "tu@empresa.com",
-        submit: "Pedí tu primer informe",
+        submit: "Pide tu primer informe",
         submitting: "Enviando…",
         successTitle: "Pedido recibido",
         successBody: "Gracias — te contactamos para coordinar tu primer informe de conciliación.",
-        error: "Ingresá tu nombre y un email de trabajo válido.",
+        error: "Ingresa tu nombre y un email de trabajo válido.",
       },
       what: {
         label: "Qué hace",
@@ -1637,7 +1651,7 @@ export const content = {
       diff: {
         label: "Por qué es distinto",
         title: "La herramienta FinOps que empieza por la factura",
-        body: "Las herramientas de gestión de costos leen lo que la nube reporta. ZeroSpend concilia contra lo que te facturaron — que no siempre es lo mismo. Especialmente si comprás en moneda local, con impuestos, o a través de un partner.",
+        body: "Las herramientas de gestión de costos leen lo que la nube reporta. ZeroSpend concilia contra lo que te facturaron — que no siempre es lo mismo. Especialmente si compras en moneda local, con impuestos, o a través de un partner.",
         badge: "Compatible con FOCUS 1.2, el estándar abierto de FinOps",
         invoiceLabel: "Factura",
         usageLabel: "Uso",
@@ -1663,15 +1677,15 @@ export const content = {
         title: "De la conexión al informe en días",
         items: [
           {
-            title: "Conectá un rol de solo lectura a tus exports de facturación",
-            body: "Apuntá un rol de solo lectura a tus exports de CUR, Cost Management o BigQuery billing.",
+            title: "Conecta un rol de solo lectura a tus exports de facturación",
+            body: "Apunta un rol de solo lectura a tus exports de CUR, Cost Management o BigQuery billing.",
           },
           {
             title: "ZeroSpend concilia tu última factura contra tu uso real",
             body: "Nuestro motor asocia cada línea facturada al consumo real y clasifica cada diferencia.",
           },
           {
-            title: "Recibís tu primer informe en 48-72 horas, sin consultores ni limpieza de tags",
+            title: "Recibes tu primer informe en 48-72 horas, sin consultores ni limpieza de tags",
             body: "Obtienes un informe de conciliación claro — las decisiones quedan de tu lado.",
           },
         ],
@@ -1960,7 +1974,7 @@ export const content = {
         submitting: "Enviando…",
         successTitle: "Pedido recibido",
         successBody: "Te avisamos cuando OneWaste esté disponible.",
-        error: "Ingresá tu nombre y un email de trabajo válido.",
+        error: "Ingresa tu nombre y un email de trabajo válido.",
       },
       pain: "Encontrar la licencia sin uso no la cancela. Encontrar el acceso de alguien que ya no está no lo cierra. Alguien tiene que entrar cuenta por cuenta y hacerlo, mientras la lista crece cada mes y la próxima renovación se acerca.",
       principle: {

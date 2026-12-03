@@ -9,7 +9,7 @@ Key facts:
 - Modular: each product works on its own or integrated with the others.
 - Products come in pairs: "Zero" products only read and diagnose, with no changes to customer systems; "One" products act on those findings, with human approval.
 - Agent governance: agents are created with tests and are not published if they fail them; actions need approval from a person other than the requester; a drifting agent has its permissions cut and its owner is notified; every action is recorded in a history that can't be altered and is metered for cost.
-- Getting started: a read-only diagnosis, with a first report in 48-72 hours.
+- How we work: map processes, choose where to start, launch the product or agent with its tests, then measure and iterate. It starts with a free 30-minute conversation. For the help desk (ZeroTouch) and infrastructure (ZeroDrift), a read-only diagnosis delivers a first report in 48-72 hours.
 
 ## Main pages
 
