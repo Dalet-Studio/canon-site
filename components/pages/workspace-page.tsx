@@ -34,7 +34,8 @@ function Card({ icon: Icon, title, body }: { icon: LucideIcon; title: string; bo
 }
 
 export function WorkspaceContent() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
+  const en = lang === 'en'
   const w = t.workspacePage
   const includeIcons = [MessagesSquare, Bot, Sparkles, FolderKanban, Smartphone, Users]
   const whereIcons = [Building2, Cloud]
@@ -73,8 +74,13 @@ export function WorkspaceContent() {
             </div>
           </div>
           <div id="video" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
-            <Video src="/videos/workspace.mp4" poster="/videos/workspace.jpg" title={w.videoTitle} />
-            <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>
+            <Video
+              key={lang}
+              src={en ? '/videos/workspace-en.mp4' : '/videos/workspace.mp4'}
+              poster={en ? '/videos/workspace-en.jpg' : '/videos/workspace.jpg'}
+              title={w.videoTitle}
+            />
+            {!en && <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>}
           </div>
         </div>
       </section>
