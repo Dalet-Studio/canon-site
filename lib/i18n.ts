@@ -412,8 +412,8 @@ export const content = {
         ],
       },
       integrations: {
-        title: "How it connects",
-        items: ["Your ITSM's REST API, read-only", "Ticket export", "As a service or on your own server"],
+        title: "Works with your ITSM",
+        items: ["ServiceNow", "InvGate", "HaloITSM", "BMC Helix", "and more"],
       },
       benefits: {
         label: "Benefits",
@@ -1486,8 +1486,8 @@ export const content = {
         ],
       },
       integrations: {
-        title: "Cómo se conecta",
-        items: ["API REST de tu ITSM, solo lectura", "Export de tickets", "Como servicio o en tu servidor"],
+        title: "Funciona con tu ITSM",
+        items: ["ServiceNow", "InvGate", "HaloITSM", "BMC Helix", "y más"],
       },
       benefits: {
         label: "Beneficios",
