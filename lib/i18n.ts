@@ -383,78 +383,45 @@ export const content = {
         eyebrow: "ZeroTouch · part of Suite Zero",
         tagline: "Suite Zero — read-only access. Zero risk of touching your data.",
         title: "An X-ray of your help desk. Every day.",
-        sub: "ZeroTouch reads your entire ITSM stack and shows you what repeats, where it stalls, and what it costs you — before it becomes the next ticket.",
+        sub: "ZeroTouch reads your whole help desk and shows you what repeats, where it gets stuck and what changed — before it turns into the next fire.",
         primary: "Get your first diagnosis",
       },
       principle: {
         label: "Sees everything. Touches nothing.",
         title: "Sees everything. Touches nothing.",
-        body: "ZeroTouch is read-only. It doesn't close tickets, doesn't reassign them, doesn't reply to end users. It diagnoses, explains, and shows you the money — the decisions are yours.",
+        body: "ZeroTouch is read-only. It doesn't close tickets, doesn't reassign them, doesn't reply to end users. It diagnoses and explains — the decisions are yours.",
       },
       how: {
         label: "How it works",
-        title: "From signal to insight, automatically",
+        title: "From your tickets to clear findings",
         steps: [
-          {
-            title: "Detect",
-            body: "Connects to your ITSM and reads everything: open and closed tickets, categories, resolution times, vendors involved, full history.",
-          },
-          {
-            title: "Classify",
-            body: "Groups by meaning, not by label: it surfaces which tickets are really the same problem repeated in different words.",
-          },
-          {
-            title: "Translate to money",
-            body: "Turns every finding into a number a manager understands, with an overall health score for the desk.",
-          },
-          {
-            title: "Prioritize",
-            body: "Orders by impact: what to tackle first, with the root cause or responsible vendor identified.",
-          },
+          { title: "Connect", body: "Read-only access to your ITSM's API or a ticket export: open and closed tickets, categories, groups and times." },
+          { title: "Group", body: "Groups by meaning, not by label: finds which tickets are the same problem described in different words." },
+          { title: "Detect", body: "Flags what repeats, what gets stuck and what changed, with 15 help desk indicators." },
+          { title: "Ask", body: "Ask in plain words — \"what keeps repeating in the network queue?\" — and get answers backed by real ticket examples." },
         ],
       },
       find: {
         label: "First report",
         title: "What you find in the first report",
         items: [
-          {
-            title: "Deflectable demand",
-            body: "Tickets with identical resolutions and low complexity that should never reach an analyst.",
-          },
-          {
-            title: "Responsible vendor",
-            body: "Vendors ranked by the volume of incidents they generate — direct input for your next renegotiation.",
-          },
-          {
-            title: "Lost knowledge",
-            body: "Draft knowledge base articles built from tickets you've already resolved.",
-          },
-          {
-            title: "Onboarding friction",
-            body: "What every new hire's first weeks cost you, measured in tickets.",
-          },
+          { title: "Problems that keep coming back", body: "Tickets that are the same problem in different words, grouped together with the fix that usually solves them. Your best candidates to automate." },
+          { title: "A messy catalog", body: "Miscategorized tickets and categories worth merging, with a confidence level for each recommendation." },
+          { title: "Where things get stuck", body: "Groups piling up work, escalations bouncing between teams and zombie tickets nobody closes." },
+          { title: "What changed", body: "Volume spikes by date and country, and categories that suddenly grow — before they become a fire." },
         ],
       },
       integrations: {
-        title: "Works with your ITSM",
-        items: ["ServiceNow", "InvGate", "HaloITSM", "BMC Helix", "and more"],
+        title: "How it connects",
+        items: ["Your ITSM's REST API, read-only", "Ticket export", "As a service or on your own server"],
       },
       benefits: {
         label: "Benefits",
-        title: "Full visibility, no installation",
+        title: "Full visibility, with no risk",
         items: [
-          {
-            title: "Full visibility without installing anything",
-            body: "Read-only access; nothing runs inside your infrastructure.",
-          },
-          {
-            title: "From first access to first report: 48 to 72 hours",
-            body: "No consultants, no data cleanup project first.",
-          },
-          {
-            title: "Full traceability",
-            body: "Every finding with its source, under Canon Platform governance.",
-          },
+          { title: "As a service or on your server", body: "Read-only access. If you prefer, it runs inside your infrastructure, with your own AI models." },
+          { title: "From first access to first report: 48 to 72 hours", body: "No consultants, no data cleanup project first." },
+          { title: "Every finding with its evidence", body: "Each finding comes with the tickets that back it up, under Canon Platform governance." },
         ],
       },
       nextStep: {
@@ -464,8 +431,8 @@ export const content = {
         href: "/onetouch",
       },
       footerCta: {
-        title: "See ZeroTouch on your incidents",
-        sub: "Bring a recent incident and we'll walk through how ZeroTouch would have handled it.",
+        title: "See ZeroTouch on your tickets",
+        sub: "Bring a ticket export and we'll show you what keeps repeating.",
       },
     },
 
@@ -1490,89 +1457,56 @@ export const content = {
         eyebrow: "ZeroTouch · parte de Suite Zero",
         tagline: "Suite Zero — acceso de solo lectura, cero riesgo de modificar tus datos.",
         title: "Radiografía de tu mesa de ayuda. Todos los días.",
-        sub: "ZeroTouch lee tu stack ITSM completo y te muestra qué se repite, dónde se atasca y cuánto te cuesta — antes de que se convierta en el próximo ticket.",
+        sub: "ZeroTouch lee tu mesa de ayuda completa y te muestra qué se repite, dónde se traba y qué cambió, antes de que se convierta en el próximo incendio.",
         primary: "Pide tu primer diagnóstico",
       },
       principle: {
         label: "Ve todo. No toca nada.",
         title: "Ve todo. No toca nada.",
-        body: "ZeroTouch es solo lectura. No cierra tickets, no los reasigna, no responde al usuario final. Diagnostica, explica y muestra el dinero — las decisiones son tuyas.",
+        body: "ZeroTouch es solo lectura. No cierra tickets, no los reasigna, no responde al usuario final. Diagnostica y explica; las decisiones son tuyas.",
       },
       how: {
         label: "Cómo funciona",
-        title: "De la señal al hallazgo, automáticamente",
+        title: "De tus tickets a hallazgos claros",
         steps: [
-          {
-            title: "Detectar",
-            body: "Se conecta a tu ITSM y lee todo: tickets abiertos y cerrados, categorías, tiempos de resolución, proveedores involucrados, historial completo.",
-          },
-          {
-            title: "Clasificar",
-            body: "Agrupa por significado, no por etiqueta: descubre qué tickets son en realidad el mismo problema repetido bajo distintas palabras.",
-          },
-          {
-            title: "Traducir a dinero",
-            body: "Convierte cada hallazgo en un número que un gerente entiende, con un score de salud general de la mesa.",
-          },
-          {
-            title: "Priorizar",
-            body: "Ordena por impacto: qué atacar primero, con la causa raíz o el proveedor responsable identificado.",
-          },
+          { title: "Conectar", body: "Acceso de solo lectura a la API de tu ITSM o a un export de tickets: abiertos y cerrados, categorías, grupos y tiempos." },
+          { title: "Agrupar", body: "Agrupa por significado, no por etiqueta: descubre qué tickets son el mismo problema contado con distintas palabras." },
+          { title: "Detectar", body: "Marca lo que se repite, lo que se traba y lo que cambió, con 15 indicadores de la mesa." },
+          { title: "Preguntar", body: "Pregúntale en palabras simples, por ejemplo «¿qué se repite en la cola de redes?», y responde con ejemplos de tickets reales." },
         ],
       },
       find: {
         label: "Primer informe",
         title: "Qué encuentras en el primer informe",
         items: [
-          {
-            title: "Demanda deflectable",
-            body: "Tickets de resolución idéntica y baja complejidad que nunca deberían llegar a un analista.",
-          },
-          {
-            title: "Proveedor responsable",
-            body: "Ranking de proveedores por volumen de incidentes que generan — insumo directo para la próxima renegociación.",
-          },
-          {
-            title: "Conocimiento perdido",
-            body: "Borradores de artículos de base de conocimiento armados a partir de tickets ya resueltos.",
-          },
-          {
-            title: "Fricción de onboarding",
-            body: "Qué le cuesta a cada persona nueva sus primeras semanas, medido en tickets.",
-          },
+          { title: "Problemas que se repiten", body: "Tickets que son el mismo problema con distintas palabras, agrupados y con la solución que suele resolverlos. Los mejores candidatos para automatizar." },
+          { title: "Catálogo desordenado", body: "Tickets mal categorizados y categorías que conviene fusionar, con el nivel de confianza de cada recomendación." },
+          { title: "Dónde se traba", body: "Grupos que acumulan trabajo, escalamientos que rebotan entre equipos y tickets zombi que nadie cierra." },
+          { title: "Qué cambió", body: "Picos de volumen por fecha y país, y categorías que crecen de golpe, antes de que se vuelvan un incendio." },
         ],
       },
       integrations: {
-        title: "Funciona con tu ITSM",
-        items: ["ServiceNow", "InvGate", "HaloITSM", "BMC Helix", "y más"],
+        title: "Cómo se conecta",
+        items: ["API REST de tu ITSM, solo lectura", "Export de tickets", "Como servicio o en tu servidor"],
       },
       benefits: {
         label: "Beneficios",
-        title: "Visibilidad completa, sin instalar nada",
+        title: "Visibilidad completa, sin riesgo",
         items: [
-          {
-            title: "Visibilidad completa sin instalar nada",
-            body: "Acceso de solo lectura; nada corre dentro de tu infraestructura.",
-          },
-          {
-            title: "Del primer acceso al primer informe: 48 a 72 horas",
-            body: "Sin consultores y sin proyecto previo de limpieza de datos.",
-          },
-          {
-            title: "Trazabilidad completa",
-            body: "Cada hallazgo con su fuente, con la gobernanza de Canon Platform.",
-          },
+          { title: "Como servicio o en tu servidor", body: "Acceso de solo lectura. Si lo prefieres, corre dentro de tu infraestructura, con tus propios modelos de IA." },
+          { title: "Del primer acceso al primer informe: 48 a 72 horas", body: "Sin consultores y sin proyecto previo de limpieza de datos." },
+          { title: "Cada hallazgo con su evidencia", body: "Cada hallazgo viene con los tickets que lo respaldan, con la gobernanza de Canon Platform." },
         ],
       },
       nextStep: {
         title: "Cuando tengas el mapa, alguien tiene que actuar.",
-        body: "OneTouch trabaja sobre cada hallazgo de ZeroTouch — con tu aprobación en cada paso.",
+        body: "OneTouch trabaja sobre cada hallazgo de ZeroTouch, con tu aprobación en cada paso.",
         linkLabel: "Conocer OneTouch",
         href: "/onetouch",
       },
       footerCta: {
-        title: "Mira ZeroTouch sobre tus incidentes",
-        sub: "Trae un incidente reciente y revisamos juntos cómo lo habría resuelto ZeroTouch.",
+        title: "Mira ZeroTouch sobre tus tickets",
+        sub: "Trae un export de tickets y te mostramos qué se repite.",
       },
     },
 

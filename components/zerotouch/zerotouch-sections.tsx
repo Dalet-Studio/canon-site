@@ -9,6 +9,10 @@ import {
   Search,
   UserPlus,
   Users,
+  Repeat,
+  Tags,
+  Hourglass,
+  TrendingUp,
 } from 'lucide-react'
 import { BenefitCards } from '@/components/benefit-cards'
 import { useLanguage } from '@/components/language-provider'
@@ -129,7 +133,7 @@ export function ZeroTouchHow() {
   )
 }
 
-const findIcons = [Filter, Users, BookOpen, UserPlus]
+const findIcons = [Repeat, Tags, Hourglass, TrendingUp]
 
 export function ZeroTouchFind() {
   const { t } = useLanguage()

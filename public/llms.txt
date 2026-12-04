@@ -22,7 +22,7 @@ Key facts:
 
 ## ZeroTouch / OneTouch — help desk
 
-- [ZeroTouch — An X-ray of your help desk. Every day.](https://www.canonplatform.com/zerotouch?lang=en): ZeroTouch reads your entire ITSM stack and shows you what repeats, where it stalls, and what it costs you — before it becomes the next ticket.
+- [ZeroTouch — An X-ray of your help desk. Every day.](https://www.canonplatform.com/zerotouch?lang=en): ZeroTouch reads your whole help desk and shows you what repeats, where it gets stuck and what changed — before it turns into the next fire.
 - [OneTouch — Knowing what's broken doesn't fix it.](https://www.canonplatform.com/onetouch?lang=en): ZeroTouch gives you the map of your help desk. OneTouch works on every finding — with your approval at every step.
 
 ## ZeroDrift / OneDrift — infrastructure and code
@@ -49,7 +49,7 @@ Key facts:
 
 - [Canon Platform — Tu operación, atendida por agentes de IA y personas. Con control.](https://www.canonplatform.com/): Atiende a tus clientes, resuelve incidentes y vigila tu nube con agentes de IA que trabajan bajo tus reglas. Lo importante lo aprueba una persona, y todo queda registrado.
 - [Workspace — Tu call center, atendido por agentes de IA y personas.](https://www.canonplatform.com/workspace): WhatsApp, web, teléfono y app móvil en una sola pantalla. Los agentes de IA resuelven lo simple, tu equipo se ocupa de lo importante, y cada conversación queda registrada.
-- [ZeroTouch — Radiografía de tu mesa de ayuda. Todos los días.](https://www.canonplatform.com/zerotouch): ZeroTouch lee tu stack ITSM completo y te muestra qué se repite, dónde se atasca y cuánto te cuesta — antes de que se convierta en el próximo ticket.
+- [ZeroTouch — Radiografía de tu mesa de ayuda. Todos los días.](https://www.canonplatform.com/zerotouch): ZeroTouch lee tu mesa de ayuda completa y te muestra qué se repite, dónde se traba y qué cambió, antes de que se convierta en el próximo incendio.
 - [ZeroDrift — Tu infraestructura, por fin explicable.](https://www.canonplatform.com/zerodrift): ZeroDrift es un SRE virtual que lee tu nube, tu código y tu historial de tickets — y responde las preguntas que solo tu ingeniero más senior podía responder. En segundos, con fuentes.
 - [ZeroSpend — Tu factura de nube dice una cosa. Tu uso dice otra.](https://www.canonplatform.com/zerospend): ZeroSpend concilia cada línea de tu factura contra tu uso real — multicloud, en tu moneda, incluso si comprás por reseller. Cada diferencia, explicada.
 - [ZeroWaste — Estás pagando por software que nadie usa.](https://www.canonplatform.com/zerowaste): Tu ELP (Effective License Position) actualizado todos los meses, no cada renovación de contrato. Lo que hoy te cuesta semanas de consultoría y decenas de miles de dólares, corriendo solo, en continuo, por una fracción del costo.
