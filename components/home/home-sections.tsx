@@ -6,10 +6,8 @@ import {
   Bot,
   Check,
   ClipboardCheck,
-  Cloud,
   FileSearch,
   Headphones,
-  Layers,
   LifeBuoy,
   MessagesSquare,
   Network,
@@ -118,7 +116,6 @@ export function HomeForWhom() {
               </div>
             ))}
           </div>
-          <p className="text-pretty text-lg leading-relaxed text-foreground/90">{f.closing}</p>
         </div>
       </div>
     </section>
@@ -139,12 +136,7 @@ export function HomeSolutions() {
             <ArrowRight className="size-4 text-muted-foreground" aria-hidden="true" />
             <span className="rounded-full border border-brand/50 bg-brand/10 px-4 py-2 text-sm font-semibold text-brand">{s.zeroOne.one}</span>
           </div>
-          <div className="flex flex-col gap-2">
-            <p className="text-pretty leading-relaxed text-foreground/90">{s.zeroOne.rule}</p>
-            <p className="text-pretty text-sm leading-relaxed text-muted-foreground">
-              <span className="font-medium text-foreground/80">{s.zeroOne.example}</span> {s.zeroOne.ladder}
-            </p>
-          </div>
+          <p className="text-pretty leading-relaxed text-foreground/90">{s.zeroOne.rule}</p>
         </div>
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
           {s.items.map((item, i) => {
@@ -219,9 +211,6 @@ export function HomeMetrics() {
               </span>
               <span className="text-4xl font-semibold tracking-tight text-brand">{it.value}</span>
               <p className="text-sm leading-relaxed text-foreground/90">{it.fact}</p>
-              <p className="text-xs text-muted-foreground">
-                {m.sourcePrefix} {it.source}
-              </p>
               <div className="mt-auto flex flex-col gap-1 border-t border-border pt-3">
                 <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-2">{it.label}</span>
                 <p className="text-sm leading-relaxed text-muted-foreground">{it.example}</p>
@@ -229,7 +218,10 @@ export function HomeMetrics() {
             </article>
           ))}
         </div>
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5 text-sm text-muted-foreground">
+        <p className="mt-4 text-xs text-muted-foreground">
+          {m.sourcePrefix} {Array.from(new Set(m.items.map((it) => it.source))).join(' · ')}
+        </p>
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5 text-sm text-muted-foreground">
           <span>{m.footer}</span>
           <Link href="#diagnosis" className="inline-flex items-center gap-1 font-medium text-brand hover:opacity-90">
             {m.cta}
@@ -303,19 +295,6 @@ export function HomeStart() {
             ))}
           </ul>
         </div>
-      </div>
-    </section>
-  )
-}
-
-export function HomeModular() {
-  const { t } = useLanguage()
-  const m = t.home.modular
-  return (
-    <section className="border-t border-border py-20 md:py-28">
-      <div className={`${wrap} grid gap-6 md:grid-cols-2`}>
-        <Card icon={Layers} title={m.left.title} body={m.left.body} />
-        <Card icon={Cloud} title={m.right.title} body={m.right.body} />
       </div>
     </section>
   )

@@ -177,12 +177,9 @@ export const content = {
         colB: "Canon Platform",
         rows: [
           { label: "What for", a: "Help each person work faster", b: "Run the company's operation with agents" },
-          { label: "Where they work", a: "On each person's computer or phone", b: "Connected to your systems, your cloud and your contact center" },
           { label: "Who sets the rules", a: "Each user", b: "The company: permissions, approvals and a stop for drifting agents" },
           { label: "What's recorded", a: "It depends on each person", b: "Every action by every agent, who approved it and what it cost" },
-          { label: "How far it goes", a: "Personal tasks", b: "Several systems, legacy, help desk and customer service" },
         ],
-        closing: "Assistants help each person. Canon runs the whole operation, and governs them too.",
       },
       solutions: {
         label: "Solutions",
@@ -192,12 +189,10 @@ export const content = {
           rule: "Each solution comes in two parts: Zero looks and tells you what's going on, without touching anything. One acts on what Zero found, with your approval.",
           zero: "Zero → sees",
           one: "One → acts",
-          example: "ZeroTouch finds that 1,000 tickets a month are the same VPN access problem. OneTouch resolves them with a procedure your team approved once.",
-          ladder: "You start with Zero, risk-free, with a first report in 48-72 hours. When you trust what it found, you turn on One.",
         },
         items: [
           { title: "Know what you have, and what breaks before you touch it", body: "A living map of your cloud, your code, your legacy systems and the business goals they support. The knowledge stays in your company, not in one person's head.", chips: ["ZeroDrift · diagnoses", "OneDrift · resolves"], href: "/zerodrift" },
-          { title: "Fewer repeated tickets", body: "See what keeps coming back to your help desk, what's misclassified and what to automate first. First report in 48-72 hours.", chips: ["ZeroTouch · diagnoses", "OneTouch · resolves"], href: "/zerotouch" },
+          { title: "Fewer repeated tickets", body: "See what keeps coming back to your help desk, what's misclassified and what to automate first.", chips: ["ZeroTouch · diagnoses", "OneTouch · resolves"], href: "/zerotouch" },
           { title: "Serve more customers without adding people", body: "An integrated contact center, built to measure: WhatsApp, web and phone in one screen, run by AI agents, people, or both.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
           { title: "Automate without losing control", body: "Describe in one sentence the agent a process needs. It's born with its tests, works by your rules, and a person approves what matters.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
           { title: "Stop paying for what you don't use", body: "Reconcile every cloud and license invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend · diagnoses", "OneSpend · resolves", "ZeroWaste · diagnoses", "OneWaste · resolves"], href: "/zerospend" },
@@ -213,7 +208,7 @@ export const content = {
       eyebrow: "Why it matters",
       title: "What operating without control costs",
       disclaimer: "Market data with sources, and estimated examples based on stated assumptions. These are not customer results.",
-      sourcePrefix: "Source:",
+      sourcePrefix: "Sources:",
       items: [
         {
           product: "ZeroDrift",
@@ -278,11 +273,9 @@ export const content = {
           "We start with a free 30-minute conversation.",
           "Priorities, scope and budget are agreed before we start.",
           "For the help desk and infrastructure, a read-only diagnosis with ZeroTouch or ZeroDrift: first report in 48-72 hours.",
+          "Start with one product and add the rest: each piece works alone or together. You pay for what you use.",
+          "As a service, run by us, or installed in your AWS, Azure or Google Cloud account, with your data and your keys.",
         ],
-      },
-      modular: {
-        left: { title: "Start with one product, add the rest", body: "Each piece works alone or together with the others. You pay for what you use." },
-        right: { title: "As a service or in your cloud", body: "Canon Platform Cloud: we run it, you start fast. Your cloud: installed in your AWS, Azure or Google Cloud account, with your data and your keys." },
       },
       partnersStrip: {
         text: "Do you build, operate, resell or recommend technology? Offer Canon Platform to your clients.",
@@ -1248,12 +1241,9 @@ export const content = {
         colB: "Canon Platform",
         rows: [
           { label: "Para qué", a: "Que cada persona trabaje más rápido", b: "Que la operación de la empresa funcione con agentes" },
-          { label: "Dónde trabajan", a: "En la computadora o el celular de cada uno", b: "Conectados a tus sistemas, tu nube y tu call center" },
           { label: "Quién pone las reglas", a: "Cada usuario", b: "La empresa: permisos, aprobaciones y freno al agente que se desvía" },
           { label: "Qué queda registrado", a: "Depende de cada uno", b: "Cada acción de cada agente, quién la aprobó y cuánto costó" },
-          { label: "Hasta dónde llega", a: "Tareas personales", b: "Varios sistemas, legado, mesa de ayuda y atención al cliente" },
         ],
-        closing: "Los asistentes ayudan a cada persona. Canon ordena la operación entera, y los gobierna también a ellos.",
       },
       solutions: {
         label: "Soluciones",
@@ -1263,12 +1253,10 @@ export const content = {
           rule: "Cada solución viene en dos partes: Zero mira y te dice qué pasa, sin tocar nada. One actúa sobre lo que encontró Zero, con tu aprobación.",
           zero: "Zero → ve",
           one: "One → actúa",
-          example: "ZeroTouch encuentra que 1.000 tickets por mes son el mismo problema de acceso a la VPN. OneTouch los resuelve con un procedimiento que tu equipo aprobó una vez.",
-          ladder: "Empiezas con Zero, sin riesgo y con el primer informe en 48-72 horas. Cuando confías en lo que encontró, activas One.",
         },
         items: [
           { title: "Conoce qué tienes y qué se rompe antes de tocarlo", body: "Un mapa vivo de tu nube, tu código, tus sistemas de legado y los objetivos de negocio que sostienen. El conocimiento queda en tu empresa, no en la cabeza de una persona.", chips: ["ZeroDrift · diagnostica", "OneDrift · resuelve"], href: "/zerodrift" },
-          { title: "Menos tickets repetidos", body: "Entiende qué vuelve una y otra vez a tu mesa de ayuda, qué está mal clasificado y qué conviene automatizar primero. Primer informe en 48-72 horas.", chips: ["ZeroTouch · diagnostica", "OneTouch · resuelve"], href: "/zerotouch" },
+          { title: "Menos tickets repetidos", body: "Entiende qué vuelve una y otra vez a tu mesa de ayuda, qué está mal clasificado y qué conviene automatizar primero.", chips: ["ZeroTouch · diagnostica", "OneTouch · resuelve"], href: "/zerotouch" },
           { title: "Atiende a más clientes sin sumar gente", body: "Un call center integrado y armado a medida: WhatsApp, web y teléfono en una sola pantalla, atendido por agentes de IA, personas o los dos juntos.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
           { title: "Automatiza sin perder el control", body: "Describe en una frase el agente que necesita un proceso. Nace con sus pruebas, trabaja bajo tus reglas y lo importante lo aprueba una persona.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
           { title: "Deja de pagar lo que no usas", body: "Concilia cada factura de nube y licencias contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend · diagnostica", "OneSpend · resuelve", "ZeroWaste · diagnostica", "OneWaste · resuelve"], href: "/zerospend" },
@@ -1284,7 +1272,7 @@ export const content = {
       eyebrow: "Por qué importa",
       title: "Lo que cuesta operar sin control",
       disclaimer: "Datos de mercado con su fuente y ejemplos estimados con supuestos. No son resultados de clientes.",
-      sourcePrefix: "Fuente:",
+      sourcePrefix: "Fuentes:",
       items: [
         {
           product: "ZeroDrift",
@@ -1349,11 +1337,9 @@ export const content = {
           "Empezamos con una charla de 30 minutos, sin costo.",
           "Prioridades, alcance y presupuesto se acuerdan antes de empezar.",
           "Para la mesa de ayuda y la infraestructura, un diagnóstico de solo lectura con ZeroTouch o ZeroDrift: primer informe en 48-72 horas.",
+          "Empiezas por un producto y sumas los demás: cada pieza funciona sola o integrada. Pagas por lo que usas.",
+          "Como servicio, operado por nosotros, o instalado en tu cuenta de AWS, Azure o Google Cloud, con tus datos y tus claves.",
         ],
-      },
-      modular: {
-        left: { title: "Empieza por un producto, suma los demás", body: "Cada pieza funciona sola o integrada con las otras. Pagas por lo que usas." },
-        right: { title: "Como servicio o en tu nube", body: "Canon Platform Cloud: lo operamos nosotros y empiezas rápido. Tu nube: instalado en tu cuenta de AWS, Azure o Google Cloud, con tus datos y tus claves." },
       },
       partnersStrip: {
         text: "¿Construyes, operas, revendes o recomiendas tecnología? Ofrece Canon Platform a tus clientes.",

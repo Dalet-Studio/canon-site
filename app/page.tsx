@@ -5,7 +5,6 @@ import {
   HomeCase,
   HomeForWhom,
   HomeGovernance,
-  HomeModular,
   HomePartnersStrip,
   HomeMetrics,
   HomeProblem,
@@ -30,7 +29,6 @@ export default function CanonPage() {
         <HomeCase />
         <HomeMetrics />
         <HomeStart />
-        <HomeModular />
         <HomePartnersStrip />
         <LeadForm producto="Canon Platform" variante="demo" accent="brand" id="diagnosis" />
       </main>
