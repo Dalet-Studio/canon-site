@@ -176,20 +176,22 @@ export function HomeSolutions() {
 }
 
 export function HomeCase() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
+  const en = lang === 'en'
   const c = t.home.caseStudy
   return (
     <section id="case" className="scroll-mt-20 border-t border-border py-20 md:py-28">
       <div className={wrap}>
         <SectionHeading label={c.label} title={c.title} description={c.body} align="center" />
         <Video
-          src="/videos/plataforma.mp4"
-          poster="/videos/plataforma.jpg"
+          key={lang}
+          src={en ? '/videos/plataforma-en.mp4' : '/videos/plataforma.mp4'}
+          poster={en ? '/videos/plataforma-en.jpg' : '/videos/plataforma.jpg'}
           title={c.title}
           className="mx-auto mt-12 max-w-4xl"
         />
         <p className="mt-3 text-center text-xs text-muted-foreground">
-          {c.caption} {t.home.videoNote}
+          {c.caption}{en ? '' : ` ${t.home.videoNote}`}
         </p>
       </div>
     </section>
