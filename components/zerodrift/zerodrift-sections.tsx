@@ -56,19 +56,21 @@ export function ZeroDriftHero() {
 }
 
 export function ZeroDriftVideo() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
+  const en = lang === 'en'
   const v = t.zerodrift.video
   return (
     <section id="video" className="scroll-mt-20 border-t border-border py-20 md:py-28">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <SectionHeading label={v.label} title={v.title} align="center" />
         <Video
-          src="/videos/zerodrift.mp4"
-          poster="/videos/zerodrift.jpg"
+          key={lang}
+          src={en ? '/videos/zerodrift-en.mp4' : '/videos/zerodrift.mp4'}
+          poster={en ? '/videos/zerodrift-en.jpg' : '/videos/zerodrift.jpg'}
           title={v.title}
           className="mx-auto mt-12 max-w-4xl"
         />
-        <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>
+        {!en && <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>}
       </div>
     </section>
   )
