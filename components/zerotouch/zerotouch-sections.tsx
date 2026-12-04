@@ -52,16 +52,16 @@ export function ZeroTouchHero() {
       heroImage={
         lang === 'en'
           ? {
-              src: '/images/zerotouch-dashboard-en.png',
-              alt: 'ZeroTouch analytics dashboard with ticket metrics, findings, and operational data',
-              mobileSrc: '/images/zerotouch-dashboard-en-mobile.png',
-              mobileAlt: 'ZeroTouch mobile view with ticket metrics, findings, and operational data',
+              src: '/images/zerotouch-visor.png',
+              alt: 'ZeroTouch analytics dashboard with ticket metrics',
+              mobileSrc: '/images/zerotouch-visor-mobile.png',
+              mobileAlt: 'ZeroTouch dashboard with ticket metrics',
             }
           : {
-              src: '/images/zerotouch-dashboard-es.png',
-              alt: 'Panel analítico de ZeroTouch con métricas de tickets, hallazgos y datos operativos',
-              mobileSrc: '/images/zerotouch-dashboard-es-mobile.png',
-              mobileAlt: 'Vista mobile de ZeroTouch con métricas de tickets, hallazgos y datos operativos',
+              src: '/images/zerotouch-visor.png',
+              alt: 'Panel analítico de ZeroTouch con métricas de tickets',
+              mobileSrc: '/images/zerotouch-visor-mobile.png',
+              mobileAlt: 'Panel de ZeroTouch con métricas de tickets',
             }
       }
     />
