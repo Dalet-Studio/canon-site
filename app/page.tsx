@@ -3,6 +3,7 @@ import { Footer } from '@/components/footer'
 import { HomeHero } from '@/components/home/home-hero'
 import {
   HomeCase,
+  HomeForWhom,
   HomeGovernance,
   HomeModular,
   HomePartnersStrip,
@@ -22,9 +23,10 @@ export default function CanonPage() {
       <main>
         <HomeHero />
         <HomeProblem />
+        <HomeForWhom />
         <HomeSolutions />
-        <HomeCase />
         <HomeGovernance />
+        <HomeCase />
         <HomeStart />
         <HomeModular />
         <HomePartnersStrip />

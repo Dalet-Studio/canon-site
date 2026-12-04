@@ -19,6 +19,7 @@ import {
   ShieldOff,
   TrendingUp,
   Workflow,
+  X,
   type LucideIcon,
 } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
@@ -27,7 +28,7 @@ import { Video } from '@/components/home/video'
 
 function Card({ icon: Icon, title, body }: { icon: LucideIcon; title: string; body: string }) {
   return (
-    <article className="flex flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6 transition-colors hover:border-brand/50">
+    <article className="flex h-full flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6 transition-colors hover:border-brand/50">
       <span className="flex size-10 items-center justify-center rounded-xl border border-border bg-background/60">
         <Icon className="size-5 text-brand" aria-hidden="true" />
       </span>
@@ -42,14 +43,16 @@ const wrap = 'mx-auto w-full max-w-6xl px-4 sm:px-6'
 export function HomeProblem() {
   const { t } = useLanguage()
   const p = t.home.problem
-  const icons = [MessagesSquare, Workflow, Repeat, TrendingUp]
+  const icons = [Network, Repeat, MessagesSquare, Workflow, TrendingUp]
   return (
     <section className="border-t border-border py-20 md:py-28">
       <div className={wrap}>
         <SectionHeading label={p.label} title={p.title} />
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
           {p.items.map((item, i) => (
-            <Card key={item.title} icon={icons[i]} title={item.title} body={item.body} />
+            <div key={item.title} className={i < 2 ? 'lg:col-span-3' : 'lg:col-span-2'}>
+              <Card icon={icons[i]} title={item.title} body={item.body} />
+            </div>
           ))}
         </div>
         <p className="mx-auto mt-12 max-w-3xl text-center text-pretty text-xl leading-relaxed text-foreground/90 sm:text-2xl">
@@ -60,10 +63,43 @@ export function HomeProblem() {
   )
 }
 
+export function HomeForWhom() {
+  const { t } = useLanguage()
+  const f = t.home.forWhom
+  return (
+    <section className="border-t border-border py-20 md:py-28">
+      <div className={`${wrap} grid gap-10 lg:grid-cols-[1.3fr_1fr]`}>
+        <div className="flex flex-col gap-8">
+          <SectionHeading label={f.label} title={f.title} />
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {f.yes.map((y) => (
+              <li key={y} className="flex items-start gap-3 rounded-2xl border border-border bg-card/60 p-5">
+                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brand/15">
+                  <Check className="size-3 text-brand" aria-hidden="true" />
+                </span>
+                <span className="text-sm leading-relaxed text-foreground/90">{y}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="flex flex-col justify-end gap-3">
+          <span className="text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">{f.noLabel}</span>
+          {f.no.map((n) => (
+            <div key={n} className="flex items-start gap-3 rounded-2xl border border-border bg-background/60 p-5">
+              <X className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+              <span className="text-sm leading-relaxed text-muted-foreground">{n}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function HomeSolutions() {
   const { t } = useLanguage()
   const s = t.home.solutions
-  const icons = [Headphones, LifeBuoy, Network, Receipt, Bot]
+  const icons = [Network, LifeBuoy, Headphones, Bot, Receipt]
   return (
     <section id="solutions" className="border-t border-border py-20 md:py-28">
       <div className={wrap}>
@@ -142,10 +178,14 @@ export function HomeGovernance() {
             <Card key={item.title} icon={icons[i]} title={item.title} body={item.body} />
           ))}
         </div>
-        <div className="mx-auto mt-14 max-w-3xl">
-          <h3 className="mb-4 text-center text-lg font-semibold tracking-tight">{g.videoTitle}</h3>
-          <Video src="/videos/fabrica-agentes.mp4" poster="/videos/fabrica-agentes.jpg" title={g.videoTitle} />
-          <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>
+        <div className="mt-10 text-center">
+          <Link
+            href="/fabrica-de-agentes"
+            className="inline-flex items-center gap-1 text-sm font-medium text-brand hover:opacity-90"
+          >
+            {g.factoryLink}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
         </div>
       </div>
     </section>

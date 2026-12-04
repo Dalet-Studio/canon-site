@@ -147,8 +147,8 @@ export const content = {
     home: {
       hero: {
         eyebrow: "Canon Platform",
-        title: "Your operations, run by AI agents and people. With control.",
-        sub: "Serve your customers, resolve incidents and watch your cloud with AI agents that work by your rules. People approve what matters, and everything is recorded.",
+        title: "Your company grew. Your operation got complex. Put AI agents to work on it, with control.",
+        sub: "For mid-size companies with several systems, a call center and a help desk. Agents serve, resolve and watch over; your team approves what matters. Everything is recorded and measured.",
         watch: "Watch the video (3 min)",
         primary: "Book a meeting",
         badges: ["As a service or in your cloud"],
@@ -156,25 +156,33 @@ export const content = {
       },
       problem: {
         label: "The problem",
-        title: "Your team fights fires every day",
+        title: "Your operation grew faster than your team",
         items: [
-          { title: "The call center can't keep up", body: "The same questions arrive on WhatsApp, web and phone, and your team answers the same things all day." },
-          { title: "Processes run on copy and paste", body: "Data entry, approvals and follow-ups are done by hand, and everyone does them their own way." },
-          { title: "Incidents keep coming back", body: "Your help desk solves the same problem under different names, again and again." },
-          { title: "The bill grows and no one knows why", body: "Cloud and licenses grow every month, and it's hard to see what's left over." },
+          { title: "Nobody has the full map", body: "Several systems, legacy and vendors. If a key person leaves, the knowledge leaves with them." },
+          { title: "The help desk solves the same thing again and again", body: "The same problem comes back under different names, and nobody sees the pattern." },
+          { title: "The call center can't keep up", body: "The same questions arrive on WhatsApp, web and phone, all day long." },
+          { title: "Manual processes between systems", body: "Data entry, approvals and follow-ups done by hand, each person their own way." },
+          { title: "The cloud and license bill keeps growing", body: "Every month it costs more, and it's hard to see what's left over." },
         ],
         closing: "AI can help. But only if you know what it does, who approved it and what it costs.",
+      },
+      forWhom: {
+        label: "Who it's for",
+        title: "Built for mid-size companies with a complex operation",
+        yes: ["Between 50 and 2,000 people.", "Several systems, legacy systems or different vendors.", "A call center, a help desk, or both.", "Cloud on AWS, Azure or Google Cloud."],
+        noLabel: "It's not for you if…",
+        no: ["You want a generic chatbot that answers without control.", "You're looking for closed software with no involvement from your team."],
       },
       solutions: {
         label: "Solutions",
         title: "Start with what hurts most",
         more: "Learn more",
         items: [
-          { title: "A call center run by agents and people", body: "An integrated call center, built to measure: WhatsApp, web and phone in one screen, handled by AI agents, people, or both.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
-          { title: "Bring order to the help desk", body: "See what repeats in your tickets, what's misclassified and what to automate first.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
-          { title: "Understand your systems", body: "A living map of your cloud, your code and your legacy systems. Before a change, you know what breaks.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
-          { title: "Pay only for what you use in cloud and licenses", body: "Reconcile every invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
-          { title: "Automate your processes with governed agents", body: "Describe in one sentence the agent a process needs. It's born with its tests, works by your rules, and a person approves what matters.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
+          { title: "Know what you have, and what breaks before you touch it", body: "A living map of your cloud, your code, your legacy systems and the business goals they support. The knowledge stays in your company, not in one person's head.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
+          { title: "Fewer repeated tickets", body: "See what keeps coming back to your help desk, what's misclassified and what to automate first. First report in 48-72 hours.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
+          { title: "Serve more customers without adding people", body: "An integrated call center, built to measure: WhatsApp, web and phone in one screen, run by AI agents, people, or both.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
+          { title: "Automate without losing control", body: "Describe in one sentence the agent a process needs. It's born with its tests, works by your rules, and a person approves what matters.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
+          { title: "Stop paying for what you don't use", body: "Reconcile every cloud and license invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
         ],
       },
       caseStudy: {
@@ -184,8 +192,8 @@ export const content = {
         caption: "Sample data.",
       },
       governance: {
-        label: "Agent governance",
-        title: "All your agents, under the same rules",
+        label: "Why Canon Platform",
+        title: "Agents that work by your rules",
         sub: "Yours, ours and third parties'. AI proposes; your team decides.",
         items: [
           { title: "Born with tests", body: "The factory creates each agent with the tests it must pass. If it fails, it never reaches production." },
@@ -194,6 +202,7 @@ export const content = {
           { title: "Everything recorded and measured", body: "What each agent did, who approved it and what it cost, in a history that can't be altered." },
         ],
         videoTitle: "How an agent is born",
+        factoryLink: "See how an agent is born in the factory",
       },
       start: {
         label: "How we work",
@@ -1182,8 +1191,8 @@ export const content = {
     home: {
       hero: {
         eyebrow: "Canon Platform",
-        title: "Tu operación, atendida por agentes de IA y personas. Con control.",
-        sub: "Atiende a tus clientes, resuelve incidentes y vigila tu nube con agentes de IA que trabajan bajo tus reglas. Lo importante lo aprueba una persona, y todo queda registrado.",
+        title: "Tu empresa creció. Tu operación se volvió compleja. Ponle agentes de IA, con control.",
+        sub: "Para empresas medianas con varios sistemas, call center y mesa de ayuda. Los agentes atienden, resuelven y vigilan; tu equipo aprueba lo importante. Todo queda registrado y medido.",
         watch: "Ver el video (3 min)",
         primary: "Agendar una entrevista",
         badges: ["Como servicio o en tu nube"],
@@ -1191,25 +1200,33 @@ export const content = {
       },
       problem: {
         label: "El problema",
-        title: "Tu equipo apaga incendios todos los días",
+        title: "Tu operación creció más rápido que tu equipo",
         items: [
-          { title: "El call center no da abasto", body: "Las mismas preguntas llegan por WhatsApp, web y teléfono, y tu equipo responde lo mismo todo el día." },
-          { title: "Los procesos dependen de copiar y pegar", body: "Cargas, aprobaciones y seguimientos se hacen a mano, y cada persona los hace a su manera." },
-          { title: "Los incidentes se repiten", body: "La mesa de ayuda resuelve el mismo problema con distintos nombres, una y otra vez." },
-          { title: "La factura sube y nadie sabe por qué", body: "La nube y las licencias crecen cada mes, y es difícil ver qué sobra." },
+          { title: "Nadie tiene el mapa completo", body: "Varios sistemas, legado y proveedores. Si se va una persona clave, se va el conocimiento." },
+          { title: "La mesa de ayuda resuelve lo mismo una y otra vez", body: "El mismo problema vuelve con distintos nombres, y nadie ve el patrón." },
+          { title: "El call center no da abasto", body: "Las mismas preguntas llegan por WhatsApp, web y teléfono, todo el día." },
+          { title: "Procesos a mano entre sistemas", body: "Cargas, aprobaciones y seguimientos a mano, y cada persona los hace a su manera." },
+          { title: "La factura de nube y licencias sube", body: "Cada mes cuesta más, y es difícil ver qué sobra." },
         ],
         closing: "La IA puede ayudar. Pero solo si sabes qué hace, quién lo aprobó y cuánto cuesta.",
+      },
+      forWhom: {
+        label: "Para quién es",
+        title: "Hecho para empresas medianas con una operación compleja",
+        yes: ["Entre 50 y 2.000 personas.", "Varios sistemas, sistemas heredados o proveedores distintos.", "Call center, mesa de ayuda o los dos.", "Nube en AWS, Azure o Google Cloud."],
+        noLabel: "No es para ti si…",
+        no: ["Buscas un chatbot genérico que responda sin control.", "Quieres un software cerrado, sin que participe tu equipo."],
       },
       solutions: {
         label: "Soluciones",
         title: "Empieza por lo que más te duele",
         more: "Ver más",
         items: [
-          { title: "Un call center con agentes y personas", body: "Un call center integrado y armado a medida: WhatsApp, web y teléfono en una sola pantalla, atendido por agentes de IA, personas o los dos juntos.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
-          { title: "Ordenar la mesa de ayuda", body: "Entiende qué se repite en tus tickets, qué está mal clasificado y qué conviene automatizar primero.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
-          { title: "Entender tus sistemas", body: "Un mapa vivo de tu nube, tu código y tus sistemas de legado. Antes de un cambio, sabes qué se rompe.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
-          { title: "Pagar lo justo en nube y licencias", body: "Concilia cada factura contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
-          { title: "Automatizar tus procesos con agentes gobernados", body: "Describe en una frase el agente que necesita un proceso. Nace con sus pruebas, trabaja bajo tus reglas y lo importante lo aprueba una persona.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
+          { title: "Conoce qué tienes y qué se rompe antes de tocarlo", body: "Un mapa vivo de tu nube, tu código, tus sistemas de legado y los objetivos de negocio que sostienen. El conocimiento queda en tu empresa, no en la cabeza de una persona.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
+          { title: "Menos tickets repetidos", body: "Entiende qué vuelve una y otra vez a tu mesa de ayuda, qué está mal clasificado y qué conviene automatizar primero. Primer informe en 48-72 horas.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
+          { title: "Atiende a más clientes sin sumar gente", body: "Un call center integrado y armado a medida: WhatsApp, web y teléfono en una sola pantalla, atendido por agentes de IA, personas o los dos juntos.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
+          { title: "Automatiza sin perder el control", body: "Describe en una frase el agente que necesita un proceso. Nace con sus pruebas, trabaja bajo tus reglas y lo importante lo aprueba una persona.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
+          { title: "Deja de pagar lo que no usas", body: "Concilia cada factura de nube y licencias contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
         ],
       },
       caseStudy: {
@@ -1219,8 +1236,8 @@ export const content = {
         caption: "Datos de ejemplo.",
       },
       governance: {
-        label: "Gobierno de agentes",
-        title: "Todos tus agentes, bajo las mismas reglas",
+        label: "Por qué Canon Platform",
+        title: "Agentes que trabajan bajo tus reglas",
         sub: "Los tuyos, los nuestros y los de terceros. La IA propone; tu equipo decide.",
         items: [
           { title: "Nacen con pruebas", body: "La fábrica crea cada agente con las pruebas que tiene que pasar. Si falla, no llega a producción." },
@@ -1229,6 +1246,7 @@ export const content = {
           { title: "Todo queda registrado y medido", body: "Qué hizo cada agente, quién lo aprobó y cuánto costó, con un historial que no se puede alterar." },
         ],
         videoTitle: "Cómo nace un agente",
+        factoryLink: "Ver cómo nace un agente en la fábrica",
       },
       start: {
         label: "Cómo trabajamos",
