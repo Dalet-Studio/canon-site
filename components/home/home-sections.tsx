@@ -79,6 +79,18 @@ export function HomeForWhom() {
             </li>
           ))}
         </ul>
+        <div className="flex flex-col gap-3 rounded-2xl border border-brand/40 bg-brand/5 p-5 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm leading-relaxed text-foreground/90">
+            <span className="font-semibold">{f.start.lead}</span> {f.start.text}
+          </p>
+          <Link
+            href="#diagnosis"
+            className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-brand hover:opacity-90"
+          >
+            {f.start.cta}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
+        </div>
 
         <div className="mt-6 flex flex-col gap-4">
           <h3 className="text-2xl font-semibold tracking-tight">{f.compareTitle}</h3>

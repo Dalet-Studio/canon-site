@@ -6,6 +6,7 @@ Key facts:
 
 - Contact: contact@canonplatform.com
 - Languages: the whole site is available in Spanish (default URLs) and English (add `?lang=en` to any URL).
+- Canon Start: a light version for companies under 50 people, to grow with control from day one and move to the full platform without changing infrastructure.
 - Modular: each product works on its own or integrated with the others.
 - Products come in pairs: "Zero" products only read and diagnose, with no changes to customer systems; "One" products act on those findings, with human approval.
 - Agent governance: agents are created with tests and are not published if they fail them; actions need approval from a person other than the requester; a drifting agent has its permissions cut and its owner is notified; every action is recorded in a history that can't be altered and is metered for cost.
