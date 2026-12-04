@@ -7,6 +7,7 @@ import {
   HomeGovernance,
   HomeModular,
   HomePartnersStrip,
+  HomeMetrics,
   HomeProblem,
   HomeSolutions,
   HomeStart,
@@ -27,6 +28,7 @@ export default function CanonPage() {
         <HomeSolutions />
         <HomeGovernance />
         <HomeCase />
+        <HomeMetrics />
         <HomeStart />
         <HomeModular />
         <HomePartnersStrip />

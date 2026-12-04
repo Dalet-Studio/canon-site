@@ -190,6 +190,43 @@ export function HomeCase() {
   )
 }
 
+export function HomeMetrics() {
+  const { t } = useLanguage()
+  const m = t.home.metrics
+  return (
+    <section id="metricas" className="scroll-mt-20 border-t border-border py-20 md:py-28">
+      <div className={wrap}>
+        <SectionHeading label={m.eyebrow} title={m.title} description={m.disclaimer} />
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {m.items.map((it) => (
+            <article key={it.product} className="flex flex-col gap-3 rounded-2xl border border-border bg-card/60 p-6">
+              <span className="self-start rounded-full border border-border bg-background/60 px-2.5 py-0.5 text-xs text-foreground/80">
+                {it.product}
+              </span>
+              <span className="text-4xl font-semibold tracking-tight text-brand">{it.value}</span>
+              <p className="text-sm leading-relaxed text-foreground/90">{it.fact}</p>
+              <p className="text-xs text-muted-foreground">
+                {m.sourcePrefix} {it.source}
+              </p>
+              <div className="mt-auto flex flex-col gap-1 border-t border-border pt-3">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-2">{it.label}</span>
+                <p className="text-sm leading-relaxed text-muted-foreground">{it.example}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5 text-sm text-muted-foreground">
+          <span>{m.footer}</span>
+          <Link href="#diagnosis" className="inline-flex items-center gap-1 font-medium text-brand hover:opacity-90">
+            {m.cta}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function HomeGovernance() {
   const { t } = useLanguage()
   const g = t.home.governance
