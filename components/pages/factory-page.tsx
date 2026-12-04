@@ -9,7 +9,8 @@ import { Video } from '@/components/home/video'
 const wrap = 'mx-auto w-full max-w-6xl px-4 sm:px-6'
 
 export function FactoryContent() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
+  const en = lang === 'en'
   const f = t.factoryPage
   const gov = t.home.governance
   const govIcons: LucideIcon[] = [ClipboardCheck, ShieldCheck, ShieldOff, FileSearch]
@@ -48,8 +49,13 @@ export function FactoryContent() {
             </div>
           </div>
           <div id="video" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
-            <Video src="/videos/fabrica-agentes.mp4" poster="/videos/fabrica-agentes.jpg" title={f.videoTitle} />
-            <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>
+            <Video
+              key={lang}
+              src={en ? '/videos/fabrica-agentes-en.mp4' : '/videos/fabrica-agentes.mp4'}
+              poster={en ? '/videos/fabrica-agentes-en.jpg' : '/videos/fabrica-agentes.jpg'}
+              title={f.videoTitle}
+            />
+            {!en && <p className="mt-3 text-center text-xs text-muted-foreground">{t.home.videoNote}</p>}
           </div>
         </div>
       </section>
