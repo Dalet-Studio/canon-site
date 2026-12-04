@@ -447,16 +447,10 @@ export const content = {
       sees: {
         label: "Context",
         title: "What ZeroDrift sees",
-        items: [
-          "Architecture & inventory across your clouds: AWS, Azure, Google Cloud, OCI",
-          "Legacy systems, such as Oracle",
-          "Dependency & blast radius maps",
-          "Source code",
-          "Deploys, pipelines & commits",
-          "Incident & ticket history (Jira, Azure DevOps)",
-          "Cloud metrics & alarms (read-only)",
-          "Permissions & vulnerabilities: who can access what, and what's exposed",
-          "Business layer: goals and priorities, and the systems that support each one",
+        groups: [
+          { title: "Your clouds and your legacy", body: "Architecture, inventory and dependencies across AWS, Azure, Google Cloud and OCI, plus legacy systems such as Oracle." },
+          { title: "Your code and its changes", body: "Source code, deploys, pipelines and commits, and the incident and ticket history in Jira or Azure DevOps." },
+          { title: "Your operation and your business", body: "Cloud metrics and alarms, who can access what and what's exposed, and which systems support each business goal." },
         ],
       },
       integrations: {
@@ -1524,16 +1518,10 @@ export const content = {
       sees: {
         label: "Contexto",
         title: "Qué ve ZeroDrift",
-        items: [
-          "Arquitectura e inventario en todas tus nubes: AWS, Azure, Google Cloud, OCI",
-          "Sistemas legados, como Oracle",
-          "Mapas de dependencias y radio de impacto",
-          "Código fuente",
-          "Deploys, pipelines y commits",
-          "Historial de incidentes y tickets (Jira, Azure DevOps)",
-          "Métricas y alarmas de la nube (solo lectura)",
-          "Permisos y vulnerabilidades: quién accede a qué y qué está expuesto",
-          "Capa de negocio: objetivos y prioridades, y qué sistemas sostienen cada uno",
+        groups: [
+          { title: "Tus nubes y tu legado", body: "Arquitectura, inventario y dependencias en AWS, Azure, Google Cloud y OCI, y sistemas legados como Oracle." },
+          { title: "Tu código y sus cambios", body: "Código fuente, deploys, pipelines y commits, y el historial de incidentes y tickets en Jira o Azure DevOps." },
+          { title: "Tu operación y tu negocio", body: "Métricas y alarmas de la nube, quién accede a qué y qué está expuesto, y qué sistemas sostienen cada objetivo de negocio." },
         ],
       },
       integrations: {

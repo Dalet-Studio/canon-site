@@ -5,7 +5,6 @@ import {
   ZeroDriftCta,
   ZeroDriftHero,
   ZeroDriftIntegrations,
-  ZeroDriftMaBand,
   ZeroDriftMigration,
   ZeroDriftNextStep,
   ZeroDriftSees,
@@ -28,7 +27,6 @@ export default function ZeroDriftPage() {
         <ZeroDriftMigration />
         <ZeroDriftNextStep />
         <ZeroDriftCta />
-        <ZeroDriftMaBand />
       </main>
       <Footer variant="product" />
     </>

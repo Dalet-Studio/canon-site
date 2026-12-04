@@ -5,17 +5,13 @@ import { useState } from 'react'
 import {
   Activity,
   ArrowRight,
-  Code2,
   GitBranch,
-  History,
   Layers,
   MessageCircle,
-  Network,
   ShieldAlert,
   Users,
   Target,
   Plug,
-  Server,
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useLanguage } from '@/components/language-provider'
@@ -25,7 +21,7 @@ import { ProductHero } from '@/components/product-hero'
 import { SectionHeading } from '@/components/section-heading'
 import { Video } from '@/components/home/video'
 
-const seesIcons = [Layers, Server, Network, Code2, GitBranch, History, Activity, ShieldAlert, Target]
+const seesIcons = [Layers, GitBranch, Target]
 const tabIcons = [Users, Activity, GitBranch, ShieldAlert, MessageCircle]
 
 export function ZeroDriftHero() {
@@ -86,18 +82,16 @@ export function ZeroDriftSees() {
     <section id="how" className="border-t border-border py-20 md:py-28">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <SectionHeading label={sees.label} title={sees.title} />
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {sees.items.map((item, index) => {
+        <ul className="mt-12 grid gap-4 md:grid-cols-3">
+          {sees.groups.map((group, index) => {
             const Icon = seesIcons[index]
             return (
-              <li
-                key={item}
-                className="flex items-center gap-4 rounded-2xl border border-border bg-card/60 p-5"
-              >
+              <li key={group.title} className="flex flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-border bg-background/60">
                   <Icon className="size-5 text-brand" aria-hidden="true" />
                 </span>
-                <span className="text-sm font-medium leading-relaxed">{item}</span>
+                <h3 className="text-lg font-semibold tracking-tight">{group.title}</h3>
+                <p className="text-sm leading-relaxed text-muted-foreground">{group.body}</p>
               </li>
             )
           })}
@@ -212,6 +206,7 @@ export function ZeroDriftUseCases() {
 export function ZeroDriftMigration() {
   const { t } = useLanguage()
   const migration = t.zerodrift.migration
+  const maBand = t.zerodrift.maBand
 
   return (
     <section className="border-t border-border py-16 md:py-20">
@@ -221,20 +216,31 @@ export function ZeroDriftMigration() {
             aria-hidden="true"
             className="pointer-events-none absolute -left-20 -bottom-24 size-64 rounded-full bg-[radial-gradient(circle,color-mix(in_oklab,var(--brand-2)_40%,transparent),transparent_70%)] blur-2xl"
           />
-          <div className="relative flex flex-col gap-5">
-            <span className="text-xs font-medium uppercase tracking-[0.18em] text-brand">
-              {migration.label}
-            </span>
-            <p className="max-w-3xl text-balance text-xl leading-relaxed sm:text-2xl">
-              {migration.body}
-            </p>
-            <Link
-              href="#demo"
-              className="inline-flex w-fit items-center gap-2 rounded-full border border-brand/50 px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-brand/15"
-            >
-              {migration.cta}
-              <ArrowRight className="size-4" aria-hidden="true" />
-            </Link>
+          <span className="relative text-xs font-medium uppercase tracking-[0.18em] text-brand">
+            {migration.label}
+          </span>
+          <div className="relative mt-6 grid gap-10 md:grid-cols-2">
+            <div className="flex flex-col gap-5">
+              <p className="text-balance text-lg leading-relaxed sm:text-xl">{migration.body}</p>
+              <Link
+                href="#demo"
+                className="inline-flex w-fit items-center gap-2 rounded-full border border-brand/50 px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-brand/15"
+              >
+                {migration.cta}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="flex flex-col gap-4 border-t border-brand/20 pt-8 md:border-l md:border-t-0 md:pl-10 md:pt-0">
+              <h3 className="text-balance text-lg font-semibold tracking-tight sm:text-xl">{maBand.heading}</h3>
+              <p className="text-pretty text-sm leading-relaxed text-muted-foreground sm:text-base">{maBand.body}</p>
+              <Link
+                href={maBand.href}
+                className="group inline-flex w-fit items-center gap-1.5 text-sm font-medium text-brand"
+              >
+                {maBand.linkLabel}
+                <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </div>
       </div>
@@ -258,32 +264,4 @@ export function ZeroDriftNextStep() {
 
 export function ZeroDriftCta() {
   return <LeadForm producto="ZeroDrift" variante="diagnosis" accent="brand" />
-}
-
-export function ZeroDriftMaBand() {
-  const { t } = useLanguage()
-  const maBand = t.zerodrift.maBand
-
-  return (
-    <section className="border-t border-border py-10 md:py-12">
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 sm:px-6">
-        <h2 className="text-balance text-lg font-semibold tracking-tight sm:text-xl">
-          {maBand.heading}
-        </h2>
-        <p className="max-w-2xl text-pretty text-sm leading-relaxed text-muted-foreground sm:text-base">
-          {maBand.body}
-        </p>
-        <Link
-          href={maBand.href}
-          className="group inline-flex w-fit items-center gap-1.5 text-sm font-medium text-brand"
-        >
-          {maBand.linkLabel}
-          <ArrowRight
-            className="size-3.5 transition-transform group-hover:translate-x-0.5"
-            aria-hidden="true"
-          />
-        </Link>
-      </div>
-    </section>
-  )
 }
