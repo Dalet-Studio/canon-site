@@ -441,18 +441,21 @@ export const content = {
       hero: {
         eyebrow: "ZeroDrift",
         title: "Your infrastructure, finally explainable.",
-        sub: "ZeroDrift is an AI SRE that reads your cloud, your code, and your ticket history — and answers the questions only your most senior engineer could answer. In seconds, with sources.",
+        sub: "ZeroDrift is an AI SRE that reads your clouds, your legacy systems, your code and your tickets, and answers two questions only your most senior engineer can answer today: why your system is the way it is, and what breaks if you touch it. With sources.",
         primary: "Get your first diagnosis",
       },
       sees: {
         label: "Context",
         title: "What ZeroDrift sees",
         items: [
-          "Architecture & inventory",
+          "Architecture & inventory across your clouds: AWS, Azure, Google Cloud, OCI",
+          "Legacy systems, such as Oracle",
           "Dependency & blast radius maps",
-          "Incident & ticket history",
-          "Live data context (read-only)",
           "Source code",
+          "Deploys, pipelines & commits",
+          "Incident & ticket history (Jira, Azure DevOps)",
+          "Cloud metrics & alarms (read-only)",
+          "Permissions & vulnerabilities: who can access what, and what's exposed",
           "Business layer: goals and priorities, and the systems that support each one",
         ],
       },
@@ -477,7 +480,7 @@ export const content = {
           {
             title: "SRE & Platform",
             pain: "3 AM. An alert fires. Nobody knows why.",
-            pitch: "Incidents correlated to code changes instantly — MTTR from hours to minutes.",
+            pitch: "Cross-checks the alert against recent deploys and code changes to get to the root cause faster.",
           },
           {
             title: "Tech Leads",
@@ -515,7 +518,7 @@ export const content = {
       },
       footerCta: {
         title: "Ask ZeroDrift about your system",
-        sub: "Connect a read-only environment and see the first answers in the same session.",
+        sub: "Book a meeting and we'll show you the first answers on a read-only environment.",
       },
     },
 
@@ -1515,18 +1518,21 @@ export const content = {
       hero: {
         eyebrow: "ZeroDrift",
         title: "Tu infraestructura, por fin explicable.",
-        sub: "ZeroDrift es un SRE virtual que lee tu nube, tu código y tu historial de tickets — y responde las preguntas que solo tu ingeniero más senior podía responder. En segundos, con fuentes.",
+        sub: "ZeroDrift es un SRE virtual que lee tus nubes, tus sistemas legados, tu código y tus tickets, y responde dos preguntas que hoy solo sabe tu ingeniero más senior: por qué tu sistema es como es y qué se rompe si lo tocas. Con fuentes.",
         primary: "Pide tu primer diagnóstico",
       },
       sees: {
         label: "Contexto",
         title: "Qué ve ZeroDrift",
         items: [
-          "Arquitectura e inventario",
+          "Arquitectura e inventario en todas tus nubes: AWS, Azure, Google Cloud, OCI",
+          "Sistemas legados, como Oracle",
           "Mapas de dependencias y radio de impacto",
-          "Historial de incidentes y tickets",
-          "Contexto de datos en vivo (solo lectura)",
           "Código fuente",
+          "Deploys, pipelines y commits",
+          "Historial de incidentes y tickets (Jira, Azure DevOps)",
+          "Métricas y alarmas de la nube (solo lectura)",
+          "Permisos y vulnerabilidades: quién accede a qué y qué está expuesto",
           "Capa de negocio: objetivos y prioridades, y qué sistemas sostienen cada uno",
         ],
       },
@@ -1551,7 +1557,7 @@ export const content = {
           {
             title: "SRE y Plataforma",
             pain: "3 AM. Salta una alerta. Nadie sabe por qué.",
-            pitch: "Incidentes correlacionados con cambios de código al instante — MTTR de horas a minutos.",
+            pitch: "Cruza la alerta con los últimos deploys y cambios de código para llegar antes al origen.",
           },
           {
             title: "Tech Leads",
@@ -1589,7 +1595,7 @@ export const content = {
       },
       footerCta: {
         title: "Pregunta a ZeroDrift sobre tu sistema",
-        sub: "Conecta un ambiente de solo lectura y mira las primeras respuestas en la misma sesión.",
+        sub: "Agendamos una entrevista y te mostramos las primeras respuestas sobre un ambiente de solo lectura.",
       },
     },
 

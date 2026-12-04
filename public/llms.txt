@@ -27,7 +27,7 @@ Key facts:
 
 ## ZeroDrift / OneDrift — infrastructure and code
 
-- [ZeroDrift — Your infrastructure, finally explainable.](https://www.canonplatform.com/zerodrift?lang=en): ZeroDrift is an AI SRE that reads your cloud, your code, and your ticket history — and answers the questions only your most senior engineer could answer. In seconds, with sources.
+- [ZeroDrift — Your infrastructure, finally explainable.](https://www.canonplatform.com/zerodrift?lang=en): ZeroDrift is an AI SRE that reads your clouds, your legacy systems, your code and your tickets, and answers two questions only your most senior engineer can answer today: why your system is the way it is, and what breaks if you touch it. With sources.
 - [OneDrift — Finding the risk doesn't fix it.](https://www.canonplatform.com/onedrift?lang=en): ZeroDrift maps your infrastructure and your code. OneDrift works on every finding — with your approval on every change.
 
 ## ZeroSpend / OneSpend — cloud spend
@@ -50,7 +50,7 @@ Key facts:
 - [Canon Platform — Tu operación, atendida por agentes de IA y personas. Con control.](https://www.canonplatform.com/): Atiende a tus clientes, resuelve incidentes y vigila tu nube con agentes de IA que trabajan bajo tus reglas. Lo importante lo aprueba una persona, y todo queda registrado.
 - [Workspace — Tu call center, atendido por agentes de IA y personas.](https://www.canonplatform.com/workspace): WhatsApp, web, teléfono y app móvil en una sola pantalla. Los agentes de IA resuelven lo simple, tu equipo se ocupa de lo importante, y cada conversación queda registrada.
 - [ZeroTouch — Radiografía de tu mesa de ayuda. Todos los días.](https://www.canonplatform.com/zerotouch): ZeroTouch lee tu mesa de ayuda completa y te muestra qué se repite, dónde se traba y qué cambió, antes de que se convierta en el próximo incendio.
-- [ZeroDrift — Tu infraestructura, por fin explicable.](https://www.canonplatform.com/zerodrift): ZeroDrift es un SRE virtual que lee tu nube, tu código y tu historial de tickets — y responde las preguntas que solo tu ingeniero más senior podía responder. En segundos, con fuentes.
+- [ZeroDrift — Tu infraestructura, por fin explicable.](https://www.canonplatform.com/zerodrift): ZeroDrift es un SRE virtual que lee tus nubes, tus sistemas legados, tu código y tus tickets, y responde dos preguntas que hoy solo sabe tu ingeniero más senior: por qué tu sistema es como es y qué se rompe si lo tocas. Con fuentes.
 - [ZeroSpend — Tu factura de nube dice una cosa. Tu uso dice otra.](https://www.canonplatform.com/zerospend): ZeroSpend concilia cada línea de tu factura contra tu uso real — multicloud, en tu moneda, incluso si comprás por reseller. Cada diferencia, explicada.
 - [ZeroWaste — Estás pagando por software que nadie usa.](https://www.canonplatform.com/zerowaste): Tu ELP (Effective License Position) actualizado todos los meses, no cada renovación de contrato. Lo que hoy te cuesta semanas de consultoría y decenas de miles de dólares, corriendo solo, en continuo, por una fracción del costo.
 - [ZeroLag — El plazo vence antes de que alguien lo note.](https://www.canonplatform.com/zerolag): ZeroLag lee tu sistema de PQRS completo y detecta lo que se repite, lo que está por vencer y de dónde viene — antes de que escale.

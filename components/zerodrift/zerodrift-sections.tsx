@@ -6,7 +6,6 @@ import {
   Activity,
   ArrowRight,
   Code2,
-  Database,
   GitBranch,
   History,
   Layers,
@@ -16,6 +15,7 @@ import {
   Users,
   Target,
   Plug,
+  Server,
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useLanguage } from '@/components/language-provider'
@@ -25,7 +25,7 @@ import { ProductHero } from '@/components/product-hero'
 import { SectionHeading } from '@/components/section-heading'
 import { Video } from '@/components/home/video'
 
-const seesIcons = [Layers, Network, History, Database, Code2, Target]
+const seesIcons = [Layers, Server, Network, Code2, GitBranch, History, Activity, ShieldAlert, Target]
 const tabIcons = [Users, Activity, GitBranch, ShieldAlert, MessageCircle]
 
 export function ZeroDriftHero() {
@@ -41,18 +41,18 @@ export function ZeroDriftHero() {
       heroImage={
         lang === 'en'
           ? {
-              src: '/images/zerodrift-dashboard-en.png',
-              alt: 'ZeroDrift dependency graph with single point of failure, orphaned resources, and cross-domain coupling findings',
-              mobileSrc: '/images/zerodrift-dashboard-en-mobile.png',
+              src: '/images/zerodrift-visor-en.png',
+              alt: 'ZeroDrift home screen with resources at risk, shared dependencies and cloud inventory',
+              mobileSrc: '/images/zerodrift-visor-en-mobile.png',
               mobileAlt:
-                'ZeroDrift mobile view with single point of failure, orphaned resources, and cross-domain coupling findings',
+                'ZeroDrift home screen with deploys, commits and cloud inventory',
             }
           : {
-              src: '/images/zerodrift-dashboard-es.png',
-              alt: 'Grafo de dependencias de ZeroDrift con hallazgos de punto único de falla, recursos huérfanos y acople cruzado',
-              mobileSrc: '/images/zerodrift-dashboard-es-mobile.png',
+              src: '/images/zerodrift-visor-es.png',
+              alt: 'Pantalla de inicio de ZeroDrift con recursos con riesgos, dependencias compartidas e inventario de la nube',
+              mobileSrc: '/images/zerodrift-visor-es-mobile.png',
               mobileAlt:
-                'Vista mobile de ZeroDrift con hallazgos de punto único de falla, recursos huérfanos y acople cruzado',
+                'Pantalla de inicio de ZeroDrift con deploys, commits e inventario de la nube',
             }
       }
     />
