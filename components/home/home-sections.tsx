@@ -19,7 +19,6 @@ import {
   ShieldOff,
   TrendingUp,
   Workflow,
-  X,
   type LucideIcon,
 } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
@@ -68,28 +67,45 @@ export function HomeForWhom() {
   const f = t.home.forWhom
   return (
     <section className="border-t border-border py-20 md:py-28">
-      <div className={`${wrap} grid gap-10 lg:grid-cols-[1.3fr_1fr]`}>
-        <div className="flex flex-col gap-8">
-          <SectionHeading label={f.label} title={f.title} />
-          <ul className="grid gap-3 sm:grid-cols-2">
-            {f.yes.map((y) => (
-              <li key={y} className="flex items-start gap-3 rounded-2xl border border-border bg-card/60 p-5">
-                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brand/15">
-                  <Check className="size-3 text-brand" aria-hidden="true" />
-                </span>
-                <span className="text-sm leading-relaxed text-foreground/90">{y}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="flex flex-col justify-end gap-3">
-          <span className="text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">{f.noLabel}</span>
-          {f.no.map((n) => (
-            <div key={n} className="flex items-start gap-3 rounded-2xl border border-border bg-background/60 p-5">
-              <X className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-              <span className="text-sm leading-relaxed text-muted-foreground">{n}</span>
-            </div>
+      <div className={`${wrap} flex flex-col gap-10`}>
+        <SectionHeading label={f.label} title={f.title} />
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {f.yes.map((y) => (
+            <li key={y} className="flex items-start gap-3 rounded-2xl border border-border bg-card/60 p-5">
+              <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brand/15">
+                <Check className="size-3 text-brand" aria-hidden="true" />
+              </span>
+              <span className="text-sm leading-relaxed text-foreground/90">{y}</span>
+            </li>
           ))}
+        </ul>
+
+        <div className="mt-6 flex flex-col gap-4">
+          <h3 className="text-2xl font-semibold tracking-tight">{f.compareTitle}</h3>
+          <div className="overflow-hidden rounded-2xl border border-border">
+            <div className="hidden grid-cols-[1fr_1.2fr_1.4fr] border-b border-border bg-card/40 text-xs font-medium uppercase tracking-[0.14em] md:grid">
+              <span className="p-4" />
+              <span className="p-4 text-muted-foreground">{f.colA}</span>
+              <span className="p-4 text-brand">{f.colB}</span>
+            </div>
+            {f.rows.map((r, i) => (
+              <div
+                key={r.label}
+                className={`grid grid-cols-2 md:grid-cols-[1fr_1.2fr_1.4fr] ${i < f.rows.length - 1 ? 'border-b border-border' : ''}`}
+              >
+                <span className="col-span-2 px-4 pt-4 text-sm font-semibold md:col-span-1 md:p-4">{r.label}</span>
+                <span className="p-4 text-sm leading-relaxed text-muted-foreground">
+                  <span className="mb-1 block text-[10px] uppercase tracking-[0.12em] md:hidden">{f.colA}</span>
+                  {r.a}
+                </span>
+                <span className="bg-brand/5 p-4 text-sm leading-relaxed text-foreground">
+                  <span className="mb-1 block text-[10px] uppercase tracking-[0.12em] text-brand md:hidden">{f.colB}</span>
+                  {r.b}
+                </span>
+              </div>
+            ))}
+          </div>
+          <p className="text-pretty text-lg leading-relaxed text-foreground/90">{f.closing}</p>
         </div>
       </div>
     </section>

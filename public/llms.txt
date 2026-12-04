@@ -1,6 +1,6 @@
 # Canon Platform
 
-> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for companies of 50 to 2,000 people with complex operations (several systems, legacy, a call center or help desk), and offered through software factories and consultancies as partners.
+> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for companies from 50 people (mid-size companies, or a department of a large one) with complex operations (several systems, legacy, a call center or help desk), and offered through software factories and consultancies as partners.
 
 Key facts:
 

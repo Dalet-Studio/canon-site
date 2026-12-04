@@ -169,9 +169,18 @@ export const content = {
       forWhom: {
         label: "Who it's for",
         title: "Built for mid-size companies with a complex operation",
-        yes: ["Between 50 and 2,000 people.", "Several systems, legacy systems or different vendors.", "A call center, a help desk, or both.", "Cloud on AWS, Azure or Google Cloud."],
-        noLabel: "It's not for you if…",
-        no: ["You want a generic chatbot that answers without control.", "You're looking for closed software with no involvement from your team."],
+        yes: ["From 50 people: mid-size companies, or a department of a large one.", "Several systems, legacy systems or different vendors.", "A call center, a help desk, or both.", "Cloud on AWS, Azure or Google Cloud."],
+        compareTitle: "Not just another assistant",
+        colA: "AI assistants for your team",
+        colB: "Canon Platform",
+        rows: [
+          { label: "What for", a: "Help each person work faster", b: "Run the company's operation with agents" },
+          { label: "Where they work", a: "On each person's computer or phone", b: "Connected to your systems, your cloud and your call center" },
+          { label: "Who sets the rules", a: "Each user", b: "The company: permissions, approvals and a stop for drifting agents" },
+          { label: "What's recorded", a: "It depends on each person", b: "Every action by every agent, who approved it and what it cost" },
+          { label: "How far it goes", a: "Personal tasks", b: "Several systems, legacy, help desk and customer service" },
+        ],
+        closing: "Assistants help each person. Canon runs the whole operation, and governs them too.",
       },
       solutions: {
         label: "Solutions",
@@ -1213,9 +1222,18 @@ export const content = {
       forWhom: {
         label: "Para quién es",
         title: "Hecho para empresas medianas con una operación compleja",
-        yes: ["Entre 50 y 2.000 personas.", "Varios sistemas, sistemas heredados o proveedores distintos.", "Call center, mesa de ayuda o los dos.", "Nube en AWS, Azure o Google Cloud."],
-        noLabel: "No es para ti si…",
-        no: ["Buscas un chatbot genérico que responda sin control.", "Quieres un software cerrado, sin que participe tu equipo."],
+        yes: ["Desde 50 personas: empresas medianas o un área de una empresa grande.", "Varios sistemas, sistemas heredados o proveedores distintos.", "Call center, mesa de ayuda o los dos.", "Nube en AWS, Azure o Google Cloud."],
+        compareTitle: "No es un asistente más",
+        colA: "Asistentes de IA para tu equipo",
+        colB: "Canon Platform",
+        rows: [
+          { label: "Para qué", a: "Que cada persona trabaje más rápido", b: "Que la operación de la empresa funcione con agentes" },
+          { label: "Dónde trabajan", a: "En la computadora o el celular de cada uno", b: "Conectados a tus sistemas, tu nube y tu call center" },
+          { label: "Quién pone las reglas", a: "Cada usuario", b: "La empresa: permisos, aprobaciones y freno al agente que se desvía" },
+          { label: "Qué queda registrado", a: "Depende de cada uno", b: "Cada acción de cada agente, quién la aprobó y cuánto costó" },
+          { label: "Hasta dónde llega", a: "Tareas personales", b: "Varios sistemas, legado, mesa de ayuda y atención al cliente" },
+        ],
+        closing: "Los asistentes ayudan a cada persona. Canon ordena la operación entera, y los gobierna también a ellos.",
       },
       solutions: {
         label: "Soluciones",
