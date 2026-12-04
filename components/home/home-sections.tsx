@@ -69,6 +69,7 @@ export function HomeForWhom() {
     <section className="border-t border-border py-20 md:py-28">
       <div className={`${wrap} flex flex-col gap-10`}>
         <SectionHeading label={f.label} title={f.title} />
+        <p className="-mt-4 text-lg font-medium text-foreground/90">{f.lead}</p>
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {f.yes.map((y) => (
             <li key={y} className="flex items-start gap-3 rounded-2xl border border-border bg-card/60 p-5">

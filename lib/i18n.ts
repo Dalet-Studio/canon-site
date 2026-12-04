@@ -169,8 +169,9 @@ export const content = {
       forWhom: {
         label: "Who it's for",
         title: "Built for mid-size companies with a complex operation",
-        yes: ["From 50 people: mid-size companies.", "Several systems, legacy systems or different vendors.", "A call center, a help desk, or both.", "Cloud on AWS, Azure or Google Cloud."],
-        start: { lead: "Fewer than 50 people?", text: "Start with Canon Start: the same platform in a light version, to grow with control from day one and move to the full version without changing anything.", cta: "Book a meeting" },
+        lead: "Your operation no longer fits in one person's head. It's for you if:",
+        yes: ["You use several systems, legacy systems or different vendors.", "You have more than one area, each with its own lead.", "You have a call center, a help desk, or both.", "Your systems change often and nobody has the full map."],
+        start: { lead: "Is your operation still simple?", text: "Start with Canon Start: the same platform in a light version, to grow with control from day one and move to the full version without changing anything.", cta: "Book a meeting" },
         compareTitle: "Not just another assistant",
         colA: "AI assistants for your team",
         colB: "Canon Platform",
@@ -1275,8 +1276,9 @@ export const content = {
       forWhom: {
         label: "Para quién es",
         title: "Hecho para empresas medianas con una operación compleja",
-        yes: ["Desde 50 personas: empresas medianas.", "Varios sistemas, sistemas heredados o proveedores distintos.", "Call center, mesa de ayuda o los dos.", "Nube en AWS, Azure o Google Cloud."],
-        start: { lead: "¿Menos de 50 personas?", text: "Empieza con Canon Start: la misma plataforma en versión liviana, para crecer con control desde el primer día y pasar a la versión completa sin cambiar nada.", cta: "Agendar una entrevista" },
+        lead: "Tu operación ya no entra en la cabeza de una persona. Es para ti si:",
+        yes: ["Usas varios sistemas, sistemas heredados o distintos proveedores.", "Tienes más de un área, cada una con su propio responsable.", "Tienes call center, mesa de ayuda o los dos.", "Tus sistemas cambian seguido y nadie tiene el mapa completo."],
+        start: { lead: "¿Tu operación todavía es simple?", text: "Empieza con Canon Start: la misma plataforma en versión liviana, para crecer con control desde el primer día y pasar a la versión completa sin cambiar nada.", cta: "Agendar una entrevista" },
         compareTitle: "No es un asistente más",
         colA: "Asistentes de IA para tu equipo",
         colB: "Canon Platform",

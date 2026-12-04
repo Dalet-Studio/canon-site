@@ -1,12 +1,12 @@
 # Canon Platform
 
-> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for mid-size companies from 50 people with complex operations (several systems, legacy, a call center or help desk), and offered through partners who build, operate, resell or refer.
+> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for mid-size companies whose operation no longer fits in one person's head (several systems or vendors, legacy, several areas, a call center or help desk), and offered through partners who build, operate, resell or refer.
 
 Key facts:
 
 - Contact: contact@canonplatform.com
 - Languages: the whole site is available in Spanish (default URLs) and English (add `?lang=en` to any URL).
-- Canon Start: a light version for companies under 50 people, to grow with control from day one and move to the full platform without changing infrastructure.
+- Canon Start: a light version for companies whose operation is still simple, to grow with control from day one and move to the full platform without changing infrastructure.
 - Modular: each product works on its own or integrated with the others.
 - Products come in pairs: "Zero" products only read and diagnose, with no changes to customer systems; "One" products act on those findings, with human approval.
 - Agent governance: agents are created with tests and are not published if they fail them; actions need approval from a person other than the requester; a drifting agent has its permissions cut and its owner is notified; every action is recorded in a history that can't be altered and is metered for cost.
