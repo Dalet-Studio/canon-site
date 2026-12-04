@@ -132,7 +132,20 @@ export function HomeSolutions() {
     <section id="solutions" className="border-t border-border py-20 md:py-28">
       <div className={wrap}>
         <SectionHeading label={s.label} title={s.title} />
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
+        <div className="mt-8 grid gap-6 rounded-2xl border border-border bg-card/40 p-6 lg:grid-cols-[auto_1fr] lg:items-center">
+          <div className="flex items-center gap-3">
+            <span className="rounded-full border border-border bg-background/70 px-4 py-2 text-sm font-semibold">{s.zeroOne.zero}</span>
+            <ArrowRight className="size-4 text-muted-foreground" aria-hidden="true" />
+            <span className="rounded-full border border-brand/50 bg-brand/10 px-4 py-2 text-sm font-semibold text-brand">{s.zeroOne.one}</span>
+          </div>
+          <div className="flex flex-col gap-2">
+            <p className="text-pretty leading-relaxed text-foreground/90">{s.zeroOne.rule}</p>
+            <p className="text-pretty text-sm leading-relaxed text-muted-foreground">
+              <span className="font-medium text-foreground/80">{s.zeroOne.example}</span> {s.zeroOne.ladder}
+            </p>
+          </div>
+        </div>
+        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
           {s.items.map((item, i) => {
             const Icon = icons[i]
             return (

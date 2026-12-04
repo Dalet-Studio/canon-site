@@ -8,8 +8,8 @@ export const content = {
     shared: {
       nav: {
         productsLabel: "Products",
-        diagnosisLabel: "Diagnosis",
-        executorLabel: "Executor",
+        diagnosisLabel: "Zero · sees",
+        executorLabel: "One · acts",
         byCanon: "by Canon Platform",
         earlyAccess: "Get early access",
         requestDemo: "Request a demo",
@@ -187,12 +187,19 @@ export const content = {
         label: "Solutions",
         title: "Start with what hurts most",
         more: "Learn more",
+        zeroOne: {
+          rule: "Each solution comes in two parts: Zero looks and tells you what's going on, without touching anything. One acts on what Zero found, with your approval.",
+          zero: "Zero → sees",
+          one: "One → acts",
+          example: "ZeroTouch finds that 1,000 tickets a month are the same VPN access problem. OneTouch resolves them with a procedure your team approved once.",
+          ladder: "You start with Zero, risk-free, with a first report in 48-72 hours. When you trust what it found, you turn on One.",
+        },
         items: [
-          { title: "Know what you have, and what breaks before you touch it", body: "A living map of your cloud, your code, your legacy systems and the business goals they support. The knowledge stays in your company, not in one person's head.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
-          { title: "Fewer repeated tickets", body: "See what keeps coming back to your help desk, what's misclassified and what to automate first. First report in 48-72 hours.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
+          { title: "Know what you have, and what breaks before you touch it", body: "A living map of your cloud, your code, your legacy systems and the business goals they support. The knowledge stays in your company, not in one person's head.", chips: ["ZeroDrift · diagnoses", "OneDrift · resolves"], href: "/zerodrift" },
+          { title: "Fewer repeated tickets", body: "See what keeps coming back to your help desk, what's misclassified and what to automate first. First report in 48-72 hours.", chips: ["ZeroTouch · diagnoses", "OneTouch · resolves"], href: "/zerotouch" },
           { title: "Serve more customers without adding people", body: "An integrated call center, built to measure: WhatsApp, web and phone in one screen, run by AI agents, people, or both.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
           { title: "Automate without losing control", body: "Describe in one sentence the agent a process needs. It's born with its tests, works by your rules, and a person approves what matters.", chips: ["Agent factory"], href: "/fabrica-de-agentes" },
-          { title: "Stop paying for what you don't use", body: "Reconcile every cloud and license invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
+          { title: "Stop paying for what you don't use", body: "Reconcile every cloud and license invoice against actual usage and find what you pay for and don't use.", chips: ["ZeroSpend · diagnoses", "OneSpend · resolves", "ZeroWaste · diagnoses", "OneWaste · resolves"], href: "/zerospend" },
         ],
       },
       caseStudy: {
@@ -1107,8 +1114,8 @@ export const content = {
     shared: {
       nav: {
         productsLabel: "Productos",
-        diagnosisLabel: "Diagnóstico",
-        executorLabel: "Ejecutor",
+        diagnosisLabel: "Zero · ve",
+        executorLabel: "One · actúa",
         byCanon: "por Canon Platform",
         earlyAccess: "Acceso anticipado",
         requestDemo: "Solicitar demo",
@@ -1286,12 +1293,19 @@ export const content = {
         label: "Soluciones",
         title: "Empieza por lo que más te duele",
         more: "Ver más",
+        zeroOne: {
+          rule: "Cada solución viene en dos partes: Zero mira y te dice qué pasa, sin tocar nada. One actúa sobre lo que encontró Zero, con tu aprobación.",
+          zero: "Zero → ve",
+          one: "One → actúa",
+          example: "ZeroTouch encuentra que 1.000 tickets por mes son el mismo problema de acceso a la VPN. OneTouch los resuelve con un procedimiento que tu equipo aprobó una vez.",
+          ladder: "Empiezas con Zero, sin riesgo y con el primer informe en 48-72 horas. Cuando confías en lo que encontró, activas One.",
+        },
         items: [
-          { title: "Conoce qué tienes y qué se rompe antes de tocarlo", body: "Un mapa vivo de tu nube, tu código, tus sistemas de legado y los objetivos de negocio que sostienen. El conocimiento queda en tu empresa, no en la cabeza de una persona.", chips: ["ZeroDrift", "OneDrift"], href: "/zerodrift" },
-          { title: "Menos tickets repetidos", body: "Entiende qué vuelve una y otra vez a tu mesa de ayuda, qué está mal clasificado y qué conviene automatizar primero. Primer informe en 48-72 horas.", chips: ["ZeroTouch", "OneTouch"], href: "/zerotouch" },
+          { title: "Conoce qué tienes y qué se rompe antes de tocarlo", body: "Un mapa vivo de tu nube, tu código, tus sistemas de legado y los objetivos de negocio que sostienen. El conocimiento queda en tu empresa, no en la cabeza de una persona.", chips: ["ZeroDrift · diagnostica", "OneDrift · resuelve"], href: "/zerodrift" },
+          { title: "Menos tickets repetidos", body: "Entiende qué vuelve una y otra vez a tu mesa de ayuda, qué está mal clasificado y qué conviene automatizar primero. Primer informe en 48-72 horas.", chips: ["ZeroTouch · diagnostica", "OneTouch · resuelve"], href: "/zerotouch" },
           { title: "Atiende a más clientes sin sumar gente", body: "Un call center integrado y armado a medida: WhatsApp, web y teléfono en una sola pantalla, atendido por agentes de IA, personas o los dos juntos.", chips: ["Workspace", "Apunte", "Casus"], href: "/workspace" },
           { title: "Automatiza sin perder el control", body: "Describe en una frase el agente que necesita un proceso. Nace con sus pruebas, trabaja bajo tus reglas y lo importante lo aprueba una persona.", chips: ["Fábrica de agentes"], href: "/fabrica-de-agentes" },
-          { title: "Deja de pagar lo que no usas", body: "Concilia cada factura de nube y licencias contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend", "OneSpend", "ZeroWaste", "OneWaste"], href: "/zerospend" },
+          { title: "Deja de pagar lo que no usas", body: "Concilia cada factura de nube y licencias contra el uso real y encuentra lo que pagas y no usas.", chips: ["ZeroSpend · diagnostica", "OneSpend · resuelve", "ZeroWaste · diagnostica", "OneWaste · resuelve"], href: "/zerospend" },
         ],
       },
       caseStudy: {
