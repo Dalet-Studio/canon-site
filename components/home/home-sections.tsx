@@ -122,6 +122,23 @@ export function HomeForWhom() {
   )
 }
 
+// Los chips con página propia son links internos; Apunte y Casus no tienen página.
+const chipPages: Record<string, string> = {
+  ZeroDrift: '/zerodrift',
+  OneDrift: '/onedrift',
+  ZeroTouch: '/zerotouch',
+  OneTouch: '/onetouch',
+  Workspace: '/workspace',
+  ZeroSpend: '/zerospend',
+  OneSpend: '/onespend',
+  ZeroWaste: '/zerowaste',
+  OneWaste: '/onewaste',
+}
+function chipHref(chip: string) {
+  if (chip === 'Agent factory' || chip === 'Fábrica de agentes') return '/fabrica-de-agentes'
+  return chipPages[chip.split(' ')[0]]
+}
+
 export function HomeSolutions() {
   const { t } = useLanguage()
   const s = t.home.solutions
@@ -142,31 +159,43 @@ export function HomeSolutions() {
           {s.items.map((item, i) => {
             const Icon = icons[i]
             return (
-              <Link
+              <div
                 key={item.title}
-                href={item.href}
-                className={`group flex flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6 transition-colors hover:border-brand/60 lg:col-span-2 ${i >= 3 ? 'lg:col-span-3' : ''}`}
+                className={`group relative flex flex-col gap-4 rounded-2xl border border-border bg-card/60 p-6 transition-colors hover:border-brand/60 lg:col-span-2 ${i >= 3 ? 'lg:col-span-3' : ''}`}
               >
                 <span className="flex size-10 items-center justify-center rounded-xl border border-border bg-background/60">
                   <Icon className="size-5 text-brand" aria-hidden="true" />
                 </span>
-                <h3 className="text-lg font-semibold tracking-tight">{item.title}</h3>
+                <h3 className="text-lg font-semibold tracking-tight">
+                  <Link href={item.href} className="after:absolute after:inset-0 after:rounded-2xl after:content-['']">
+                    {item.title}
+                  </Link>
+                </h3>
                 <p className="flex-1 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
                 <div className="flex flex-wrap gap-1.5">
-                  {item.chips.map((c) => (
-                    <span
-                      key={c}
-                      className="rounded-full border border-border bg-background/60 px-2.5 py-0.5 text-xs text-foreground/80"
-                    >
-                      {c}
-                    </span>
-                  ))}
+                  {item.chips.map((c) => {
+                    const href = chipHref(c)
+                    const cls = 'rounded-full border border-border bg-background/60 px-2.5 py-0.5 text-xs text-foreground/80'
+                    return href ? (
+                      <Link
+                        key={c}
+                        href={href}
+                        className={`${cls} relative z-10 transition-colors hover:border-brand/60 hover:text-brand`}
+                      >
+                        {c}
+                      </Link>
+                    ) : (
+                      <span key={c} className={cls}>
+                        {c}
+                      </span>
+                    )
+                  })}
                 </div>
                 <span className="inline-flex items-center gap-1 text-sm font-medium text-brand">
                   {s.more}
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
-              </Link>
+              </div>
             )
           })}
         </div>
