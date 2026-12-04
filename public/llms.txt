@@ -1,6 +1,6 @@
 # Canon Platform
 
-> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for companies from 50 people (mid-size companies, or a department of a large one) with complex operations (several systems, legacy, a call center or help desk), and offered through software factories and consultancies as partners.
+> Canon Platform puts AI agents and people to work together in a company's operations — customer service, help desk, infrastructure, cloud spend and licenses — under the company's rules. People approve what matters, every agent action is recorded and metered, and agents earn autonomy over time. It runs as a service or installed in the customer's own cloud (AWS, Azure or Google Cloud). Built for mid-size companies from 50 people with complex operations (several systems, legacy, a call center or help desk), and offered through partners who build, operate, resell or refer.
 
 Key facts:
 
@@ -16,7 +16,7 @@ Key facts:
 
 - [Canon Platform — Your operations, run by AI agents and people. With control.](https://www.canonplatform.com/?lang=en): Serve your customers, resolve incidents and watch your cloud with AI agents that work by your rules. People approve what matters, and everything is recorded.
 - [Workspace — Your call center, run by AI agents and people.](https://www.canonplatform.com/workspace?lang=en): WhatsApp, web, phone and a mobile app in one screen. AI agents handle the simple things, your team takes care of what matters, and every conversation is recorded.
-- [Partners — Built for software factories and consultancies](https://www.canonplatform.com/partners?lang=en): Deliver AI agent products to large, regulated clients without building a control plane from scratch. The trust layer, ready for your brand.
+- [Partners — For those who bring AI agents to mid-size companies](https://www.canonplatform.com/partners?lang=en): Four ways to work with us: build, operate, resell or refer. The trust layer, ready for your brand.
 - [A control plane for AI agents in production](https://www.canonplatform.com/plataforma?lang=en): Orchestrate, govern and observe AI agents with transparent metering, identity-based policies and full traceability from day one.
 - [Agent factory — Build your own agents. Governed from day one.](https://www.canonplatform.com/fabrica-de-agentes?lang=en): Describe the agent you need in one sentence. The factory builds it with its tools and its tests, and if it doesn't pass them, it isn't published.
 
@@ -55,7 +55,7 @@ Key facts:
 - [ZeroWaste — Estás pagando por software que nadie usa.](https://www.canonplatform.com/zerowaste): Tu ELP (Effective License Position) actualizado todos los meses, no cada renovación de contrato. Lo que hoy te cuesta semanas de consultoría y decenas de miles de dólares, corriendo solo, en continuo, por una fracción del costo.
 - [ZeroLag — El plazo vence antes de que alguien lo note.](https://www.canonplatform.com/zerolag): ZeroLag lee tu sistema de PQRS completo y detecta lo que se repite, lo que está por vencer y de dónde viene — antes de que escale.
 - [Fábrica de agentes — Crea tus propios agentes. Gobernados desde el primer día.](https://www.canonplatform.com/fabrica-de-agentes): Describe en una frase el agente que necesitas. La fábrica lo arma con sus herramientas y sus pruebas, y si no las pasa, no se publica.
-- [Partners — Pensado para software factories y consultoras](https://www.canonplatform.com/partners): Entrega productos con agentes de IA a clientes grandes y regulados, sin construir un plano de control desde cero. La capa de confianza, lista para tu marca.
+- [Partners — Para quienes llevan agentes de IA a empresas medianas](https://www.canonplatform.com/partners): Cuatro formas de trabajar con nosotros: construir, operar, revender o recomendar. La capa de confianza, lista para tu marca.
 - [Un plano de control para agentes de IA en producción](https://www.canonplatform.com/plataforma): Orquesta, gobierna y observa agentes de IA con medición transparente, políticas basadas en identidad y trazabilidad completa desde el primer día.
 
 ## Optional

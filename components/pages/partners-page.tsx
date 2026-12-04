@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowRight, Building2, Check, Code2 } from 'lucide-react'
+import { ArrowRight, Building2, Check, Code2, Handshake, Store } from 'lucide-react'
 import { useLanguage } from '@/components/language-provider'
 import { NodeGraph } from '@/components/node-graph'
 import { SectionHeading } from '@/components/section-heading'
@@ -9,7 +9,7 @@ import { SectionHeading } from '@/components/section-heading'
 export function PartnersContent() {
   const { t } = useLanguage()
   const p = t.partnersPage
-  const icons = [Code2, Building2]
+  const icons = [Code2, Building2, Store, Handshake]
   return (
     <>
       <section className="relative overflow-hidden">
@@ -39,7 +39,7 @@ export function PartnersContent() {
       <section className="border-t border-border py-20 md:py-28">
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
           <SectionHeading title={p.waysLabel} />
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {p.ways.map((w, i) => {
               const Icon = icons[i]
               return (
@@ -47,12 +47,14 @@ export function PartnersContent() {
                   <span className="flex size-10 items-center justify-center rounded-xl border border-border bg-background/60">
                     <Icon className="size-5 text-brand" aria-hidden="true" />
                   </span>
-                  <h3 className="text-lg font-semibold tracking-tight">{w.title}</h3>
+                  <span className="text-xs font-medium uppercase tracking-[0.16em] text-brand">{w.verb}</span>
+                  <h3 className="-mt-2 text-lg font-semibold tracking-tight">{w.title}</h3>
                   <p className="text-sm leading-relaxed text-muted-foreground">{w.body}</p>
                 </article>
               )
             })}
           </div>
+          <p className="mt-6 text-sm text-muted-foreground">{p.waysNote}</p>
         </div>
       </section>
 
