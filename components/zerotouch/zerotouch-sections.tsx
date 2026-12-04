@@ -52,15 +52,15 @@ export function ZeroTouchHero() {
       heroImage={
         lang === 'en'
           ? {
-              src: '/images/zerotouch-visor.png',
+              src: '/images/zerotouch-visor-en.png',
               alt: 'ZeroTouch analytics dashboard with ticket metrics',
-              mobileSrc: '/images/zerotouch-visor-mobile.png',
+              mobileSrc: '/images/zerotouch-visor-en-mobile.png',
               mobileAlt: 'ZeroTouch dashboard with ticket metrics',
             }
           : {
-              src: '/images/zerotouch-visor.png',
+              src: '/images/zerotouch-visor-es.png',
               alt: 'Panel analítico de ZeroTouch con métricas de tickets',
-              mobileSrc: '/images/zerotouch-visor-mobile.png',
+              mobileSrc: '/images/zerotouch-visor-es-mobile.png',
               mobileAlt: 'Panel de ZeroTouch con métricas de tickets',
             }
       }
